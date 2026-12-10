@@ -129,7 +129,7 @@ button:disabled{opacity:.35;cursor:default}
   <p>A playlist that never ends has left nothing out. That is why it is hard to remember.</p>
   <div class="do">
     <h3>Your turn · fill side A</h3>
-    <p>One side of a C90 holds forty-five minutes. Tap records onto the tape and get as close to the end as you can. Go over, and the last record is cut off.</p>
+    <p>These sixteen records are from my own collection, and together they run for more than a hundred minutes. One side of a C90 holds forty-five. Choose what goes on. Go over, and the last record is cut off.</p>
     <div class="btns" id="fill"></div>
     <div class="bar"><i id="fill-bar"></i></div>
     <p class="out" id="fill-out" aria-live="polite">0:00 of 45:00 used.</p>
@@ -415,6 +415,7 @@ button:disabled{opacity:.35;cursor:default}
     <dt>Personal history</dt><dd>My own account. Nothing from my early years survives, so there are no photographs or tapes of that time.</dd>
     <dt>Paid airtime</dt><dd>The passage on stations that charge for a slot is based on my own correspondence. No station is named and no amounts are quoted from it.</dd>
     <dt>Music</dt><dd>No music is stored on this page. Every Listen link and player opens the official source: BBC Radio 1 for the Essential Mix, !K7 for DJ-Kicks, Axis Records for Live at the Liquid Room, Resident Advisor for its podcast, and the show's own player for The Midnight Project.</dd>
+    <dt>Records in the game</dt><dd>The sixteen records in the tape game are from my own collection. Titles, artists and lengths are those of the versions I own. Nothing is played.</dd>
     <dt>Images</dt><dd>This version uses no photographs. The objects are drawn for this page. Photographs will be added only from Wikimedia Commons under a free licence, each listed here with its author, licence and link.</dd>
     <dt>Products and brands</dt><dd>Product names belong to their makers and are mentioned as history. Links go to the makers' own pages. Nobody paid to be listed and there are no affiliate links.</dd>
     <dt>Type</dt><dd>Big Shoulders Display, Newsreader and JetBrains Mono, served by Google Fonts under the SIL Open Font License.</dd>
@@ -523,19 +524,20 @@ button:disabled{opacity:.35;cursor:default}
   tn.addEventListener('input',function(){card.title=tn.value.trim();paint()});
 
   /* 2. fill side A */
-  var REC=[372,318,455,405,520,345,388,430,296,480,365,410],on={},FULL=2700,fbar=$('fill-bar'),fo=$('fill-out');
+  var REC=[["Jeff Mills","The Bells",288],["Laurent Garnier","Crispy Bacon",341],["The Aztec Mystic","Jaguar",396],["Dave Clarke","Wisdom to the Wise",371],["Dave Clarke","Southside",258],["Slam","Positive Education",515],["Speedy J","Pullover",237],["Speedy J","Pannik",456],["Joey Beltram","Drome",241],["Basic Channel","Phylyps Trak",599],["Vainqueur","Lyot (Maurizio Mix)",420],["Vitalic","La Rock 01",332],["Luke Slater","All Exhale (Trunk Mix)",412],["Technasia","Hydra",318],["Richie Hawtin","Minus Orange",402],["Octave One","Blackwater",444]],on={},FULL=2700,fbar=$('fill-bar'),fo=$('fill-out');
   fbar.style.transition='width .2s';
-  REC.forEach(function(sec,i){
+  REC.forEach(function(r,i){
     var b=document.createElement('button');b.type='button';b.setAttribute('aria-pressed','false');
-    b.textContent='Record '+('0'+(i+1)).slice(-2)+' · '+mmss(sec);
+    b.appendChild(document.createTextNode(r[1]));var sm=document.createElement('small');sm.textContent=r[0]+' · '+mmss(r[2]);b.appendChild(sm);
     b.addEventListener('click',function(){
       on[i]=!on[i];b.setAttribute('aria-pressed',on[i]?'true':'false');
-      var tot=0,n=0;REC.forEach(function(v,j){if(on[j]){tot+=v;n++}});
+      var tot=0,names=[];REC.forEach(function(v,j){if(on[j]){tot+=v[2];names.push(v[1])}});
+      var n=names.length,out=REC.length-n;
       fbar.style.width=Math.min(100,tot/FULL*100)+'%';
-      if(tot>FULL){card.side='';fo.textContent=mmss(tot)+' of 45:00. Too long by '+mmss(tot-FULL)+'. The last record is cut off. Take something out.'}
-      else if(tot===FULL){card.side=n+' records, 45:00 exactly';fo.textContent='45:00 exactly. Not a second of blank tape. '+(REC.length-n)+' records did not make it.'}
-      else if(FULL-tot<=60&&n){card.side=n+' records, '+mmss(FULL-tot)+' to spare';fo.textContent=mmss(tot)+' of 45:00. That is a side. '+(REC.length-n)+' records did not make it. An exact fit exists.'}
-      else{card.side=n?n+' records, '+mmss(FULL-tot)+' of blank tape':'';fo.textContent=mmss(tot)+' of 45:00 used. '+mmss(FULL-tot)+' of blank tape left.'}
+      if(tot>FULL){card.side='';fo.textContent=mmss(tot)+' of 45:00. Too long by '+mmss(tot-FULL)+'. The last record is cut off. Something has to go.'}
+      else if(tot===FULL){card.side=names.join(', ')+' (45:00 exactly)';fo.textContent='45:00 exactly. Not a second of blank tape. '+out+' records stayed in the crate.'}
+      else if(FULL-tot<=60&&n){card.side=names.join(', ')+' ('+mmss(tot)+')';fo.textContent=mmss(tot)+' of 45:00. That is a side. '+out+' records stayed in the crate. An exact fit exists.'}
+      else{card.side=n?names.join(', ')+' ('+mmss(tot)+')':'';fo.textContent=mmss(tot)+' of 45:00 used. '+mmss(FULL-tot)+' of blank tape left.'}
       paint();
     });
     $('fill').appendChild(b);
