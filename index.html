@@ -527,9 +527,10 @@ button:disabled{opacity:.35;cursor:default}
   /* sound: everything you hear is generated here */
   let ac=null,master=null,muted=false,nbuf=null,hissNode=null;
   function audio(){
-    if(ac){if(ac.state==='suspended')ac.resume();return ac}
+    if(ac){if(ac.state!=='running')ac.resume();return ac}
     try{
-      const C=window.AudioContext||window.webkitAudioContext;ac=new C();
+      try{if(navigator.audioSession)navigator.audioSession.type='playback'}catch(e){}
+      const C=window.AudioContext||window.webkitAudioContext;ac=new C();if(ac.state!=='running')ac.resume();
       master=ac.createGain();master.gain.value=muted?0:.8;master.connect(ac.destination);
       const n=ac.sampleRate;nbuf=ac.createBuffer(1,n,n);const d=nbuf.getChannelData(0);for(let i=0;i<n;i++)d[i]=Math.random()*2-1;
     }catch(e){ac=null}
