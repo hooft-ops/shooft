@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Press Record</title>
 <meta name="claude:search" content="Press Record is a year-end gift from Sebastiaan Hooft to listeners of The Midnight Project: a first-person essay on the mixtape and the DJ as selector, from the cassette to the digital mix, with techno as the thread. Each of the seven parts ends with a small game about an object of its time: build a 1980s taping kit, fill one side of a C90, rewind a spilled tape with a pencil, wire up two turntables, burn a CD, clear 200 promos in 90 seconds. The games fill in the inlay card of your own tape. A reading page in concrete grey with condensed display type and a record-red accent, with numbered sources, a timeline, questions and answers and a colophon.">
+<meta name="robots" content="noindex">
 <meta name="description" content="The story of the mixtape, from the first cassette to The Midnight Project, with techno as the thread. An essay on selectors by Sebastiaan Hooft, with seven small games.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;900&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
@@ -136,10 +137,27 @@ button:disabled{opacity:.35;cursor:default}
 </section>
 
 <style>
-.tapebox{display:flex;flex-direction:column;align-items:center;gap:.5rem}
-#cass{width:100%;max-width:320px;touch-action:none;cursor:grab}
-#cass .ln{fill:none;stroke:var(--ink);stroke-width:2}
-#cass .spill{fill:none;stroke:var(--rec);stroke-width:2.5;stroke-linecap:round}
+.stage{margin:2.2rem 0 0;padding:1rem 0 0;border-top:2px solid var(--ink);display:grid;gap:.7rem}
+.stage .top{display:flex;align-items:flex-end;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+.stage .yr{font-family:var(--display);font-weight:900;font-size:clamp(3.4rem,15vw,5.6rem);line-height:.82;letter-spacing:-.01em}
+.stage h3{font-family:var(--mono);font-size:.82rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);line-height:1.4;text-align:right}
+.stage p{margin:0;font-size:1.05rem;line-height:1.5}
+.stage svg{width:100%;height:auto;display:block;touch-action:none;cursor:grab}
+.stage .ink{fill:none;stroke:var(--ink);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.stage .thin{fill:none;stroke:var(--ink);stroke-width:1;stroke-linecap:round}
+.stage .red{fill:var(--rec);stroke:none}
+.stage .act{display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+.stage .act button{border-color:var(--rec);color:var(--rec)}
+#reel-l,#spill,#cass .red{transform-box:view-box}
+#reel-l.hint{transform-origin:130px 94px;animation:nudge 2.2s ease-in-out infinite}
+@keyframes nudge{0%,55%,100%{transform:rotate(0)}70%{transform:rotate(26deg)}85%{transform:rotate(-7deg)}}
+#spill{transform-origin:180px 186px;animation:sway 3.2s ease-in-out infinite alternate}
+@keyframes sway{from{transform:rotate(-1.2deg)}to{transform:rotate(1.6deg)}}
+#pack-l,#pack-r{transition:r .2s ease-out}
+#g-pencil.done #cass{animation:settle .45s ease-out}
+@keyframes settle{35%{transform:translateY(4px)}}
+#g-pencil.done #cass .red{animation:pull .6s ease-in forwards}
+@keyframes pull{to{transform:translateY(-46px);opacity:0}}
 </style>
 <section class="idea" id="fixed-hour">
   <div class="n mono"><span>Idea 3 of 7</span></div>
@@ -148,21 +166,27 @@ button:disabled{opacity:.35;cursor:default}
   <p>A C90 cassette held forty-five minutes a side. There was a longer tape, the C120, but it was so thin that it stretched and broke, so ninety minutes became the practical ceiling.<sup><a href="#s25">25</a></sup> I learned to plan the last record of side A so it would not be cut off.</p>
   <p>A recordable CD held seventy-four minutes.<sup><a href="#s26">26</a></sup> In October 1995 Jeff Mills played at the Liquid Room in Tokyo, and the recording came out as a mix CD: thirty-eight tracks in sixty-seven minutes.<sup><a href="#s10">10</a></sup> No techno mix has been admired more, and part of the reason is the pressure of the clock. Nothing stays longer than it has to.</p>
   <p>A digital file has no limit at all. Yet the weekly shows that replaced the tape settled on one or two hours anyway. A fixed length forces an opening, a middle and an end. Take the limit away and the mix does not get better. It only gets longer.</p>
-  <div class="do">
-    <h3>Your turn · rewind with a pencil</h3>
-    <p>Thin tape came loose. Everyone who owned cassettes knew the fix. Put the pencil in the reel and turn: drag in circles on the cassette, or use the button.</p>
-    <div class="tapebox">
-      <svg id="cass" viewBox="0 0 240 150" role="img" aria-label="A cassette with tape spilling out of it">
-        <rect class="ln" x="10" y="10" width="220" height="110" rx="8"/>
-        <rect class="ln" x="45" y="38" width="150" height="50" rx="6"/>
-        <g id="reel-l"><circle class="ln" cx="85" cy="63" r="15"/><path class="ln" d="M85 48v8M72 70l7-4M98 70l-7-4"/></g>
-        <circle class="ln" cx="155" cy="63" r="15"/>
-        <path class="spill" id="spill" d="M70 120c-20 40 40 10 55 22s45 8 50-22"/>
-        <path class="ln" d="M60 120l8-18h104l8 18"/>
-      </svg>
-      <div class="btns"><button id="wind-btn" type="button">Turn the pencil</button></div>
-    </div>
-    <p class="out" id="wind-out" aria-live="polite">The tape is out. Eight turns to go.</p>
+  <div class="stage" id="g-pencil">
+    <div class="top"><span class="yr">1963</span><h3>Your turn<br>The compact cassette</h3></div>
+    <p>Thin tape came loose. Everyone who owned cassettes knew the fix. Put the pencil in the reel and turn it: drag in circles on the drawing.</p>
+    <svg id="cass" viewBox="0 0 360 250" role="img" aria-label="A cassette with tape spilling out and a pencil in the left reel">
+      <rect class="ink" x="20" y="16" width="320" height="170" rx="12"/>
+      <rect class="thin" x="44" y="32" width="272" height="100" rx="6"/>
+      <path class="thin" d="M60 48h240M60 58h150"/>
+      <rect class="ink" x="96" y="70" width="168" height="48" rx="24"/>
+      <circle class="thin" id="pack-l" cx="130" cy="94" r="12"/>
+      <circle class="thin" id="pack-r" cx="230" cy="94" r="12"/>
+      <circle class="ink" cx="230" cy="94" r="9"/><path class="ink" d="M230 85v5M222.200 98.500l4.300-2.500M237.800 98.500l-4.300-2.500"/>
+      <path class="ink" d="M92 186l14-38h148l14 38"/>
+      <circle class="thin" cx="150" cy="170" r="4"/><circle class="thin" cx="210" cy="170" r="4"/>
+      <circle class="thin" cx="34" cy="30" r="3"/><circle class="thin" cx="326" cy="30" r="3"/><circle class="thin" cx="34" cy="172" r="3"/><circle class="thin" cx="326" cy="172" r="3"/>
+      <path class="ink" id="spill" d="M124 186c-34 58 44 18 66 40s74 4 52-40"/>
+      <g id="reel-l" class="hint">
+        <circle class="ink" cx="130" cy="94" r="9"/><path class="ink" d="M130 85v5M122.200 98.500l4.300-2.500M137.800 98.500l-4.300-2.500"/>
+        <rect class="red" x="126" y="18" width="8" height="70" rx="1"/><path class="red" d="M126 88h8l-4 9z"/>
+      </g>
+    </svg>
+    <div class="act"><p class="out" id="wind-out" aria-live="polite">The tape is out. Eight turns to go.</p><button id="wind-btn" type="button">Turn the pencil</button></div>
   </div>
 </section>
 
@@ -521,21 +545,23 @@ button:disabled{opacity:.35;cursor:default}
   var NEED=8*2*Math.PI,acc=0,cass=$('cass'),reel=$('reel-l'),spill=$('spill'),wo=$('wind-out'),wb=$('wind-btn'),lastA=null,LEN=spill.getTotalLength?spill.getTotalLength():260;
   spill.style.strokeDasharray=LEN;
   function wind(d){
-    if(acc>=NEED)return;
+    if(acc>=NEED)return;reel.classList.remove('hint');
     acc=Math.min(NEED,acc+d);var p=acc/NEED;
-    spill.style.strokeDashoffset=LEN*p;reel.setAttribute('transform','rotate('+(acc*180/Math.PI)+' 85 63)');
+    spill.style.strokeDashoffset=LEN*p;reel.setAttribute('transform','rotate('+(acc*180/Math.PI)+' 130 94)');packs(p);
     var left=Math.ceil((NEED-acc)/(2*Math.PI));
-    if(acc>=NEED){wo.textContent='Tight again. Thin tape stretches, which is why a C120 broke and a C90 did not.';wb.textContent='Spill it again';card.cond='Repaired with a pencil';paint()}
+    if(acc>=NEED){wo.textContent='Tight again. Thin tape stretches, which is why a C120 broke and a C90 did not.';wb.textContent='Spill it again';card.cond='Repaired with a pencil';paint();$('g-pencil').classList.add('done')}
     else{wo.textContent=left+(left===1?' turn':' turns')+' to go.'}
   }
-  function ang(e){var r=cass.getBoundingClientRect();return Math.atan2(e.clientY-(r.top+r.height*63/150),e.clientX-(r.left+r.width*85/240))}
+  function ang(e){var r=cass.getBoundingClientRect();return Math.atan2(e.clientY-(r.top+r.height*94/250),e.clientX-(r.left+r.width*130/360))}
+  function packs(p){$('pack-l').setAttribute('r',12+p*9);$('pack-r').setAttribute('r',21-p*9)}
+  packs(0);
   cass.addEventListener('pointerdown',function(e){lastA=ang(e);try{cass.setPointerCapture(e.pointerId)}catch(x){}});
   cass.addEventListener('pointermove',function(e){
     if(lastA===null)return;var a=ang(e),d=a-lastA;if(d>Math.PI)d-=2*Math.PI;if(d<-Math.PI)d+=2*Math.PI;lastA=a;wind(Math.abs(d));
   });
   ['pointerup','pointercancel','pointerleave'].forEach(function(n){cass.addEventListener(n,function(){lastA=null})});
   wb.addEventListener('click',function(){
-    if(acc>=NEED){acc=0;spill.style.strokeDashoffset=0;reel.removeAttribute('transform');wo.textContent='The tape is out. Eight turns to go.';wb.textContent='Turn the pencil';return}
+    if(acc>=NEED){acc=0;spill.style.strokeDashoffset=0;reel.removeAttribute('transform');packs(0);$('g-pencil').classList.remove('done');wo.textContent='The tape is out. Eight turns to go.';wb.textContent='Turn the pencil';return}
     wind(Math.PI);
   });
 
