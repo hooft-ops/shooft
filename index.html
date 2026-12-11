@@ -2,13 +2,11 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Press Record</title>
-<meta name="claude:search" content="Press Record is a year-end gift from Sebastiaan Hooft to listeners of The Midnight Project: a first-person essay on the mixtape and the DJ as selector, from the cassette to the digital mix, with techno as the thread. Seven ideas with numbered sources, a timeline with listen links, questions and answers, a list of what was never documented, and a colophon. A reading page in concrete grey with condensed display type and a record-red accent.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Midnight Project in 2026</title>
 <meta name="robots" content="noindex">
-<meta name="description" content="The story of the mixtape, from the first cassette to The Midnight Project, with techno as the thread. An essay on selectors by Sebastiaan Hooft, with seven small games.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;900&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<meta name="description" content="The Midnight Project in 2026, in numbers, next to every year since the first episode in 2022. A year-end gift for the Midnighters from Sebastiaan Hooft.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;900&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
 <style>
 /* Plan: one reading column on concrete grey; condensed industrial display type; mono counters like a tape deck; record red only for the record dot, links and live controls. */
 :root{--bg:#e6e7e3;--panel:#f2f3f0;--ink:#15181b;--muted:#50575b;--line:#c2c5c0;--rec:#b3240f;
@@ -28,427 +26,112 @@ sup a{text-decoration:none;padding:0 .12em}
 .mono{font-family:var(--mono);font-size:.82rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
+<style>
+.hero{padding:2.4rem 0 0}
+.gift{color:var(--rec);margin:0 0 .7rem}
+.hero h1{font-weight:900;font-size:clamp(3rem,13vw,7rem);text-transform:uppercase;letter-spacing:-.01em}
+.hero h1 em{font-style:normal;color:var(--rec);display:block;font-size:1.5em;line-height:.9}
+.stand{font-size:1.4rem;line-height:1.32;margin:1.1rem 0 1rem}
+.letter{border-left:3px solid var(--rec);padding:.2rem 0 .2rem 1rem;margin:0 0 1rem;font-size:1.1rem;line-height:1.5}
+.letter p:last-child{margin:0}
+.note{border:1px dashed var(--line);padding:.6rem .8rem;margin:1.2rem 0 0;font-family:var(--mono);font-size:.78rem;line-height:1.5;color:var(--muted)}
+section{padding-top:2.8rem}
+h2{font-weight:900;font-size:clamp(2rem,7.5vw,2.9rem);text-transform:uppercase;border-top:2px solid var(--ink);padding-top:1rem;margin-bottom:1rem}
+.big{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem 1rem;margin:0;padding:0;list-style:none}
+.big b{display:block;font-family:var(--display);font-weight:900;font-size:clamp(3.2rem,14vw,5rem);line-height:.9;font-variant-numeric:tabular-nums}
+.big li:first-child b{color:var(--rec)}
+.big span{font-family:var(--mono);font-size:.8rem;letter-spacing:.05em;text-transform:uppercase;color:var(--muted);line-height:1.4;display:block;margin-top:.35rem}
+.cmp{width:100%;border-collapse:collapse;margin:0 0 1.8rem;font-family:var(--mono);font-size:.9rem;font-variant-numeric:tabular-nums}
+.cmp caption{text-align:left;font-family:var(--mono);font-size:.82rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);padding-bottom:.4rem}
+.cmp th{text-align:left;font-weight:600;width:3.4rem;padding:.22rem 0}
+.cmp .v{text-align:right;width:3.6rem;font-weight:600}
+.cmp .b i{display:block;height:.9rem;background:var(--ink)}
+.cmp .now th,.cmp .now .v{color:var(--rec)}
+.cmp .now .b i{background:var(--rec)}
+.rank{list-style:none;margin:0 0 1.4rem;padding:0;font-size:1.12rem}
+.rank li{display:flex;gap:.8rem;justify-content:space-between;border-bottom:1px solid var(--line);padding:.4rem 0}
+.rank b{font-family:var(--mono);font-size:.95rem;font-variant-numeric:tabular-nums}
+.rank li.now b,.rank li.now span{color:var(--rec)}
+.rank.yrs li{justify-content:flex-start}
+.rank.yrs span{flex:1}
+.names{font-size:1.12rem;line-height:1.6}
+.play{display:flex;flex-wrap:wrap;gap:.9rem;align-items:center;margin-top:.6rem}
+button{font-family:var(--mono);font-size:.84rem;font-weight:600;padding:.7rem .9rem;border:2px solid var(--rec);background:var(--rec);color:#fff;cursor:pointer;min-height:44px}
+button:disabled{opacity:.4;cursor:default}
+.play a,.small a{font-family:var(--mono);font-size:.84rem}
+iframe{width:100%;border:0;display:block;margin-top:.8rem}
+.small{font-size:.98rem;line-height:1.5;color:var(--muted)}
+.small p{margin:0 0 .6em}
+footer{padding-top:2.4rem}
+</style>
 </head>
 <body>
 <main>
-
-<style>
-.hero{padding:2.4rem 0 2rem;border-bottom:2px solid var(--ink)}
-.gift{color:var(--rec);margin:0 0 .7rem}
-.hero h1{font-weight:900;font-size:clamp(3.4rem,15vw,8.5rem);letter-spacing:-.01em;text-transform:uppercase;display:flex;flex-wrap:wrap;gap:0 .22em;align-items:center}
-.dot{display:inline-block;width:.42em;height:.42em;border-radius:50%;background:var(--rec);animation:rec 1.6s steps(1) 3}
-@keyframes rec{50%{opacity:.25}}
-.stand{font-size:1.42rem;line-height:1.32;margin:1.1rem 0 1rem;max-width:34rem}
-.letter{border-left:3px solid var(--rec);padding:.2rem 0 .2rem 1rem;margin:0 0 1.2rem;font-size:1.1rem;line-height:1.5}
-.letter p:last-child{margin:0}
-.by{display:flex;flex-wrap:wrap;gap:.3rem 1.2rem}
-.note{border:1px dashed var(--line);padding:.6rem .8rem;margin:1.2rem 0 0;font-family:var(--mono);font-size:.78rem;line-height:1.5;color:var(--muted)}
-.toc{margin:1.6rem 0 0;padding:0;list-style:none;display:grid;gap:.2rem;font-size:1.02rem;line-height:1.4}
-.toc a{color:var(--ink)}
-.toc b{font-family:var(--mono);font-size:.78rem;font-weight:600;color:var(--muted);display:inline-block;width:1.8rem}
-</style>
 <header class="hero">
-  <p class="mono gift">A year-end gift for the Midnighters · December 2026</p>
-  <h1><span class="dot" aria-hidden="true"></span><span>Press</span><span>Record</span></h1>
-  <p class="stand">The story of the mixtape, from the first cassette to The Midnight Project. Techno is the thread.</p>
-  <div class="letter">
-    <p>Midnighters, this one is for you. Every week I hand you an hour of music. This time I wanted to give you the story behind it.</p>
-    <p>Happy new year, Sebastiaan</p>
-  </div>
-  <div class="by mono"><span>By Sebastiaan Hooft</span><span>Published 30 December 2026</span><span>12 minute read</span></div>
-  <p class="note">Preview. Embedded players cannot load in this preview. On shooft.com they play on the page.</p>
-  <ol class="toc" aria-label="Contents">
-    <li><b>1</b><a href="#a-person">A mixtape is a person</a></li>
-    <li><b>2</b><a href="#leaving-out">Choosing is leaving out</a></li>
-    <li><b>3</b><a href="#fixed-hour">The fixed hour</a></li>
-    <li><b>4</b><a href="#trust">Trust travels</a></li>
-    <li><b>5</b><a href="#mistakes">Mistakes left in</a></li>
-    <li><b>6</b><a href="#abundance">From scarcity to abundance</a></li>
-    <li><b>7</b><a href="#every-week">Every week</a></li>
-    <li><b>+</b><a href="#timeline">Timeline</a>, <a href="#questions">questions</a>, <a href="#gaps">what nobody wrote down</a>, <a href="#colophon">colophon</a>, <a href="#sources">sources</a></li>
-  </ol>
+<p class="mono gift">A year-end gift for the Midnighters · December 2026</p>
+<h1>The Midnight Project in <em>2026</em></h1>
+<p class="stand">One year of the show in numbers, next to every year before it.</p>
+<div class="letter">
+<p>Midnighters, every week I hand you an hour of techno. This is what those hours added up to this year, and how that compares with the four years before.</p>
+<p>Happy new year,<br>Sebastiaan</p>
+</div>
+<p class="note">Preview. Counted up to and including episode 235. The final numbers for 2026 go in on 30 December.</p>
 </header>
 
-<style>
-.lead{padding-top:2rem}
-.lead p:first-child{font-size:1.34rem;line-height:1.45}
-section.idea{padding-top:2.6rem}
-.idea h2{font-weight:900;font-size:clamp(2.1rem,7.5vw,3.1rem);text-transform:uppercase;margin:.35rem 0 1.1rem}
-.idea h2 a,.back h2 a{color:inherit;text-decoration:none}
-.idea .n{display:flex;gap:.8rem;align-items:center}
-.idea .n::after{content:"";flex:1;height:1px;background:var(--line)}
-.do{margin:1.5rem 0 0;border:2px solid var(--ink);background:var(--panel);padding:1rem;display:flex;flex-direction:column;gap:.65rem}
-.do h3{font-family:var(--mono);font-size:.82rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--rec);line-height:1.3}
-.do p{margin:0;font-size:1.02rem;line-height:1.5}
-.do input{font-family:var(--mono);font-size:1rem;padding:.7rem;border:2px solid var(--ink);background:var(--bg);color:var(--ink);width:100%;min-height:44px}
-.out{font-family:var(--mono);font-size:.9rem;line-height:1.5;min-height:1.4em}
-.learn{border-top:1px solid var(--line);padding-top:.5rem;font-style:italic}
-.btns{display:flex;flex-wrap:wrap;gap:.5rem}
-button{font-family:var(--mono);font-size:.84rem;font-weight:600;padding:.7rem .9rem;border:2px solid var(--ink);background:transparent;color:var(--ink);cursor:pointer;min-height:44px;text-align:left}
-button small{display:block;font-weight:400;color:var(--muted);font-size:.74rem}
-button.go{background:var(--rec);border-color:var(--rec);color:#fff}
-button:disabled{opacity:.35;cursor:default}
-[aria-checked="true"],[aria-pressed="true"]{background:var(--ink);color:var(--bg)}
-[aria-checked="true"] small,[aria-pressed="true"] small{color:var(--bg)}
-.bar{height:10px;background:var(--line);overflow:hidden}
-.bar i{display:block;height:100%;width:0;background:var(--rec)}
-.kit{display:flex;flex-direction:column;gap:.9rem}
-.kit .grp{display:flex;flex-direction:column;gap:.4rem}
-.kit .hd{display:flex;align-items:center;gap:.5rem}
-.kit svg{width:26px;height:26px;flex:none}
-</style>
-<section class="lead">
-  <p>You press play on a mix. An hour of music starts, and for that hour you do not have to choose anything. Someone else already did.</p>
-  <p>Today that mix is a file. It arrives as a stream, a podcast episode or a radio show. When I started it was a cassette with handwriting on the label. People still call both a mixtape, and they are right to. The plastic was never the point. A mixtape is one person's choices, in one order, handed to someone else.</p>
-  <p>This is the story of that person, told through techno, the music I have played for most of my life. The name for them is the selector.</p>
+<section aria-labelledby="h-year">
+<h2 id="h-year">The year</h2>
+<ul class="big">
+<li><b>219</b><span>artists you heard here for the first time</span></li>
+<li><b>456</b><span>artists in total</span></li>
+<li><b>640</b><span>tracks played</span></li>
+<li><b>48</b><span>episodes, one every Wednesday</span></li>
+</ul>
+<p style="margin-top:1.4rem">Almost half of the artists in the show this year had never been in it before. More than 200 promos come in every week and about thirteen make the hour.</p>
 </section>
 
-<section class="idea" id="a-person">
-  <div class="n mono"><span>Idea 1 of 7</span></div>
-  <h2><a href="#a-person">A mixtape is a person</a></h2>
-  <p>Before techno had a name, Detroit had a voice on the radio at midnight. The Electrifying Mojo played Funkadelic next to Kraftwerk and asked the city to switch on its porch lights for his Midnight Funk Association. People did.<sup><a href="#s6">6</a></sup></p>
-  <p>A few years later the same city had The Wizard. That was Jeff Mills, though almost nobody knew it. By his own account the station chose the name. He was on call several times a day and later had a nightly show, working with three turntables and a tape machine. He stayed on the radio for about eight years.<sup><a href="#s8">8</a></sup> Listeners had no face to go with the sound. They had the choices he made, and that was enough to follow him.</p>
-  <p>That is what a mixtape carries. The carrier changes about every ten years. In August 1963 Philips showed the compact cassette in Berlin. Its engineer, Lou Ottens, had settled the size with a block of wood that fitted his jacket pocket, and Philips let other companies use the format free of charge.<sup><a href="#s1">1</a></sup><sup><a href="#s2">2</a></sup> After the cassette came the mix CD, the stream and the podcast. Each was announced as the end of the one before.</p>
-  <p>My own first tapes never had a name. I did not think they needed one. Whoever got one knew whose it was.</p>
-  <div class="tape">
-    <span class="mono">The mixtape for this chapter</span>
-    <strong>The Wizard Mixes</strong>
-    <span class="mono meta">Jeff Mills on WJLB Detroit, 1986 to 1989</span>
-    <p>Radio mixes as listeners taped them off the air. Uploaded by the label Creme Organization. It is not an official release.</p>
-    <div class="btns"><button type="button" class="load" data-src="https://w.soundcloud.com/player/?url=https%3A%2F%2Fsoundcloud.com%2Fcremeorganization%2Fthe-wizard-mixes-jeff-mills&color=%23b3240f&auto_play=true&show_comments=false" data-h="166" data-title="The Wizard Mixes">Play it here</button><a href="https://soundcloud.com/cremeorganization/the-wizard-mixes-jeff-mills">Open on SoundCloud</a></div>
-    <div class="slot"></div>
-  </div>
+<section aria-labelledby="h-cmp">
+<h2 id="h-cmp">Next to the years before</h2>
+<table class="cmp"><caption>Episodes</caption><tbody><tr><th scope="row">2022</th><td class="b"><i style="width:56.6%"></i></td><td class="v">30</td></tr><tr><th scope="row">2023</th><td class="b"><i style="width:98.1%"></i></td><td class="v">52</td></tr><tr><th scope="row">2024</th><td class="b"><i style="width:98.1%"></i></td><td class="v">52</td></tr><tr><th scope="row">2025</th><td class="b"><i style="width:100.0%"></i></td><td class="v">53</td></tr><tr class=now><th scope="row">2026</th><td class="b"><i style="width:90.6%"></i></td><td class="v">48</td></tr></tbody></table><table class="cmp"><caption>Tracks played</caption><tbody><tr><th scope="row">2022</th><td class="b"><i style="width:50.4%"></i></td><td class="v">354</td></tr><tr><th scope="row">2023</th><td class="b"><i style="width:91.9%"></i></td><td class="v">645</td></tr><tr><th scope="row">2024</th><td class="b"><i style="width:95.7%"></i></td><td class="v">672</td></tr><tr><th scope="row">2025</th><td class="b"><i style="width:100.0%"></i></td><td class="v">702</td></tr><tr class=now><th scope="row">2026</th><td class="b"><i style="width:91.2%"></i></td><td class="v">640</td></tr></tbody></table><table class="cmp"><caption>Artists</caption><tbody><tr><th scope="row">2022</th><td class="b"><i style="width:62.8%"></i></td><td class="v">290</td></tr><tr><th scope="row">2023</th><td class="b"><i style="width:90.0%"></i></td><td class="v">416</td></tr><tr><th scope="row">2024</th><td class="b"><i style="width:80.1%"></i></td><td class="v">370</td></tr><tr><th scope="row">2025</th><td class="b"><i style="width:100.0%"></i></td><td class="v">462</td></tr><tr class=now><th scope="row">2026</th><td class="b"><i style="width:98.7%"></i></td><td class="v">456</td></tr></tbody></table><table class="cmp"><caption>Artists heard for the first time</caption><tbody><tr><th scope="row">2022</th><td class="b"><i style="width:90.1%"></i></td><td class="v">290</td></tr><tr><th scope="row">2023</th><td class="b"><i style="width:100.0%"></i></td><td class="v">322</td></tr><tr><th scope="row">2024</th><td class="b"><i style="width:73.0%"></i></td><td class="v">235</td></tr><tr><th scope="row">2025</th><td class="b"><i style="width:82.6%"></i></td><td class="v">266</td></tr><tr class=now><th scope="row">2026</th><td class="b"><i style="width:68.0%"></i></td><td class="v">219</td></tr></tbody></table>
+<p>Since the first episode on 7 April 2022 that makes 235 episodes, 3,013 tracks and 1,332 artists. More than half of those artists, 736, were in the show exactly once.</p>
 </section>
 
-<section class="idea" id="leaving-out">
-  <div class="n mono"><span>Idea 2 of 7</span></div>
-  <h2><a href="#leaving-out">Choosing is leaving out</a></h2>
-  <p>I did not start with turntables. I started with a video recorder. I taped music from television onto VHS and cut out the talking. I did not know it then, but that was my first selection: keep the music, lose everything else.</p>
-  <p>The first people to make dance tapes worked the same way, with a razor blade. In the early 1970s Tom Moulton spliced tape by hand for a club on Fire Island. By his account, forty-five minutes of music took about eighty hours.<sup><a href="#s3">3</a></sup> Most of that time went into deciding what would not be on it.</p>
-  <p>That is the part of the work nobody hears. A mix of thirteen records is also a list of several hundred records that were considered and put back. The head of one promo service has said that as a radio DJ he received around five hundred new tracks a week, more hours of music than a person is awake.<sup><a href="#s17">17</a></sup> Nobody can play that. Somebody can listen and say no, again and again, until an hour is left.</p>
-  <p>A playlist that never ends has left nothing out. That is why it is hard to remember.</p>
-  <div class="tape">
-    <span class="mono">The mixtape for this chapter</span>
-    <strong>Live in Chicago, Valentine's Day 1986</strong>
-    <span class="mono meta">Frankie Knuckles · 80 minutes</span>
-    <p>Early Chicago house, recorded in the club. From the archive of the Chicago DJ Braxton Holmes, who kept the tape and published it in 2022.</p>
-    <div class="btns"><button type="button" class="load" data-src="https://w.soundcloud.com/player/?url=https%3A%2F%2Fsoundcloud.com%2Fbraxtonholmes%2Fvalentinesession&color=%23b3240f&auto_play=true&show_comments=false" data-h="166" data-title="Live in Chicago, Valentine's Day 1986">Play it here</button><a href="https://soundcloud.com/braxtonholmes/valentinesession">Open on SoundCloud</a></div>
-    <div class="slot"></div>
-  </div>
+<section aria-labelledby="h-most">
+<h2 id="h-most">Most played in 2026</h2>
+<ol class="rank"><li><span>Adam Beyer</span><b>16</b></li><li><span>Victor Ruiz</span><b>13</b></li><li><span>Pan-Pot</span><b>12</b></li><li><span>Mark Reeve</span><b>11</b></li><li><span>Belocca</span><b>10</b></li><li><span>Zafer Atabey</span><b>9</b></li><li><span>Pablo Say</span><b>9</b></li><li><span>Teenage Mutants</span><b>8</b></li><li><span>Anna Reusch</span><b>8</b></li></ol>
+<p>The number is how many tracks by that artist were in the show this year. Among the artists who were new to the show, Chris Liebing and HNGT came back most, with four tracks each. I played 14 tracks of my own.</p>
+<h3 class="mono" style="margin:1.6rem 0 .4rem">Number one in each year</h3>
+<ol class="rank yrs"><li><b>2022</b><span>Adam Beyer</span><b>9</b></li><li><b>2023</b><span>Horatio</span><b>13</b></li><li><b>2024</b><span>Horatio and Adam Beyer</span><b>15</b></li><li><b>2025</b><span>Adam Beyer</span><b>30</b></li><li class=now><b>2026</b><span>Adam Beyer</span><b>16</b></li></ol>
 </section>
 
-<style>
-.stage{margin:2.2rem 0 0;padding:1rem 0 0;border-top:2px solid var(--ink);display:grid;gap:.7rem}
-.stage .top{display:flex;align-items:flex-end;justify-content:space-between;gap:1rem;flex-wrap:wrap}
-.stage .yr{font-family:var(--display);font-weight:900;font-size:clamp(3.4rem,15vw,5.6rem);line-height:.82;letter-spacing:-.01em}
-.stage h3{font-family:var(--mono);font-size:.82rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);line-height:1.4;text-align:right}
-.stage p{margin:0;font-size:1.05rem;line-height:1.5}
-.stage svg{width:100%;height:auto;display:block;touch-action:none;cursor:grab}
-.stage .ink{fill:none;stroke:var(--ink);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
-.stage .thin{fill:none;stroke:var(--ink);stroke-width:1;stroke-linecap:round}
-.stage .red{fill:var(--rec);stroke:none}
-.stage .act{display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap}
-.stage .act button{border-color:var(--rec);color:var(--rec)}
-.stage svg{touch-action:auto;cursor:auto}
-.stage .hold{touch-action:none;user-select:none;-webkit-user-select:none;background:var(--rec);border-color:var(--rec);color:#fff}
-.stage .act button.hold{color:#fff}
-.stage .row{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center}
-.stage input[type=range]{width:100%;accent-color:var(--rec);height:44px;margin:0}
-.stage input[type=text]{font-family:var(--mono);font-size:1rem;padding:.7rem;border:2px solid var(--ink);background:var(--bg);color:var(--ink);width:100%;min-height:44px}
-.stage .fig{font-family:var(--mono);font-size:1.3rem;font-weight:600;font-variant-numeric:tabular-nums}
-.spin{transform-box:fill-box;transform-origin:center}
-.rolling .spin{animation:roll 1.4s linear infinite}
-@keyframes roll{to{transform:rotate(360deg)}}
-.lamp{fill:var(--line)}
-.rolling .lamp,.locked .lamp{fill:var(--rec)}
-.wave rect{fill:var(--ink)}
-.slots{display:grid;grid-template-columns:repeat(13,1fr);gap:3px}
-.slots span{aspect-ratio:1;border:1px solid var(--line);display:grid;place-items:center;font-family:var(--mono);font-size:.62rem;font-variant-numeric:tabular-nums;min-width:0}
-.slots span.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
-#mute{position:fixed;right:.8rem;bottom:.8rem;z-index:5;background:var(--bg);font-size:.74rem;padding:.5rem .7rem;min-height:40px}
-@media (max-width:480px){.slots{grid-template-columns:repeat(7,1fr)}}
-#reel-l,#spill,#cass .red{transform-box:view-box}
-#reel-l.hint{transform-origin:130px 94px;animation:nudge 2.2s ease-in-out infinite}
-@keyframes nudge{0%,55%,100%{transform:rotate(0)}70%{transform:rotate(26deg)}85%{transform:rotate(-7deg)}}
-#spill{transform-origin:180px 186px;animation:sway 3.2s ease-in-out infinite alternate}
-@keyframes sway{from{transform:rotate(-1.2deg)}to{transform:rotate(1.6deg)}}
-#pack-l,#pack-r{transition:r .2s ease-out}
-#g-pencil.done #cass{animation:settle .45s ease-out}
-@keyframes settle{35%{transform:translateY(4px)}}
-#g-pencil.done #cass .red{animation:pull .6s ease-in forwards}
-@keyframes pull{to{transform:translateY(-46px);opacity:0}}
-</style>
-<section class="idea" id="fixed-hour">
-  <div class="n mono"><span>Idea 3 of 7</span></div>
-  <h2><a href="#fixed-hour">The fixed hour</a></h2>
-  <p>Every carrier came with a limit, and the limit shaped the mix.</p>
-  <p>A C90 cassette held forty-five minutes a side. There was a longer tape, the C120, but it was so thin that it stretched and broke, so ninety minutes became the practical ceiling.<sup><a href="#s25">25</a></sup> I learned to plan the last record of side A so it would not be cut off.</p>
-  <p>A recordable CD held seventy-four minutes.<sup><a href="#s26">26</a></sup> In October 1995 Jeff Mills played at the Liquid Room in Tokyo, and the recording came out as a mix CD: thirty-eight tracks in sixty-seven minutes.<sup><a href="#s10">10</a></sup> No techno mix has been admired more, and part of the reason is the pressure of the clock. Nothing stays longer than it has to.</p>
-  <p>A digital file has no limit at all. Yet the weekly shows that replaced the tape settled on one or two hours anyway. A fixed length forces an opening, a middle and an end. Take the limit away and the mix does not get better. It only gets longer.</p>
-  <div class="tape">
-    <span class="mono">The mixtape for this chapter</span>
-    <strong>Live at the Liquid Room, Tokyo</strong>
-    <span class="mono meta">Jeff Mills · recorded October 1995 · 67 minutes</span>
-    <p>Thirty-eight tracks, with the crowd and the rough edges left in. This is an upload by a listener; we could not find one from Axis Records itself.</p>
-    <div class="btns"><button type="button" class="load" data-src="https://www.youtube-nocookie.com/embed/C6gl9ngTHc8?autoplay=1" data-h="0" data-title="Live at the Liquid Room, Tokyo">Play it here</button><a href="https://www.youtube.com/watch?v=C6gl9ngTHc8">Open on YouTube</a></div>
-    <div class="slot"></div>
-  </div>
+<section aria-labelledby="h-five">
+<h2 id="h-five">In the show every year</h2>
+<p>Twenty-six artists have been in The Midnight Project in every one of its five years.</p>
+<p class="names">Adam Beyer, Alan Fitzpatrick, Anna Reusch, Bart Skils, Belocca, Eli Brown, HI-LO, Horatio, Joyhauser, Layton Giordani, Marco Faraone, Marie Vaunt, Mark Reeve, Mha Iri, Pleasurekraft, Push, Rebuke, Space 92, Spartaque, T78, Teenage Mutants, UMEK, Uto Karem, Victor Ruiz, Wehbba, Weska.</p>
 </section>
 
-<style>
-.rack{display:flex;flex-wrap:wrap;align-items:center;gap:0;font-family:var(--mono);font-size:.78rem;min-height:2.4rem}
-.rack span{border:2px solid var(--ink);padding:.35rem .5rem;background:var(--bg)}
-.rack i{display:inline-block;width:1.4rem;height:3px;background:var(--rec)}
-</style>
-<section class="idea" id="trust">
-  <div class="n mono"><span>Idea 4 of 7</span></div>
-  <h2><a href="#trust">Trust travels</a></h2>
-  <p>A tape moved because one person trusted another. In Europe, where I grew up, almost none of this was written down at the time.</p>
-  <p>In Rotterdam the route ran through a cloakroom. From December 1989 the club Parkzicht recorded its DJs and sold a new tape roughly every two weeks. The unofficial ones were sold by the bouncers, at the coat check and in the car park. Hundreds survive.<sup><a href="#s5">5</a></sup> In Amsterdam, Dano was playing on pirate radio from 1984, years before the big parties.<sup><a href="#s5">5</a></sup> I bought my records in the Amsterdam shops, gabber first and then techno, and recorded my own tapes at home.</p>
-  <p>Further east the route was radio. In West Berlin, Monika Dietl's shows were the guide to early techno, and before the Wall fell they were often the only way people in East Berlin could hear it.<sup><a href="#s14">14</a></sup> One East German station is said to have played tracks in full, without talking over them, so that listeners could tape them cleanly.<sup><a href="#s15">15</a></sup> In Antwerp, a record shop owner recalls customers carrying home cassettes of New York radio, so the shop knew what to order.<sup><a href="#s13">13</a></sup> In Britain, whole nights were recorded and sold as packs of up to twelve cassettes.<sup><a href="#s4">4</a></sup></p>
-  <p>In each case the route was personal. You played a tape because of who gave it to you.</p>
-  <p>The route today is called syndication. A DJ finishes one show and offers it to stations in many cities and countries, and there are services whose business is to make that match.<sup><a href="#s28">28</a></sup> There is a part of it that listeners rarely see. Some stations charge the DJ for the slot. At a small internet station it may be a few tens of pounds a month. The stations explain it plainly: an independent station pays for streaming, hosting, rent and people, and it receives more shows than it has hours. Radio has long had a name for programme makers buying their own airtime: brokered programming.<sup><a href="#s29">29</a></sup></p>
-  <p>Other stations take a show because they want it, and no money moves. I offer mine free of charge and I never pay for placement. A show that airs because a station chose it carries the old kind of trust, the kind that came with a tape from a friend.</p>
-  <div class="tape">
-    <span class="mono">The mixtape for this chapter</span>
-    <strong>Parkzicht, Rotterdam, May 1991</strong>
-    <span class="mono meta">A club tape</span>
-    <p>One of the tapes the club sold. Uploaded by an account named Parkzicht Rotterdam; we could not verify who runs it.</p>
-    <div class="btns"><button type="button" class="load" data-src="https://w.soundcloud.com/player/?url=https%3A%2F%2Fsoundcloud.com%2Fparkzicht-rotterdam%2Fparkzicht-5-1991&color=%23b3240f&auto_play=true&show_comments=false" data-h="166" data-title="Parkzicht, Rotterdam, May 1991">Play it here</button><a href="https://soundcloud.com/parkzicht-rotterdam/parkzicht-5-1991">Open on SoundCloud</a></div>
-    <div class="slot"></div>
-  </div>
+<section aria-labelledby="h-me">
+<h2 id="h-me">How this started</h2>
+<p>I started at thirteen, recording music from television on VHS and cutting the talking out. After that came two turntables, a mixer and a cassette deck. The Midnight Project is the same job, every week: listen to everything and keep very little.</p>
 </section>
 
-<section class="idea" id="mistakes">
-  <div class="n mono"><span>Idea 5 of 7</span></div>
-  <h2><a href="#mistakes">Mistakes left in</a></h2>
-  <p>The Liquid Room recording was not meant to be perfect. Mills had proposed a live recording in place of a studio mix, and it came out with the crowd audible and the rough edges kept.<sup><a href="#s10">10</a></sup> Thirty years later it has been issued again, on cassette.<sup><a href="#s11">11</a></sup></p>
-  <p>A few years after Tokyo, Richie Hawtin went the other way. For a 2001 release he cut more than a hundred tracks into loops and rebuilt them on a computer.<sup><a href="#s12">12</a></sup> The mix stopped being a record of a night and became a composition.</p>
-  <p>Both are legitimate. The difference matters more now, because software can assemble a mix by itself, matching tempo and key.<sup><a href="#s30">30</a></sup> A flawless blend is no longer proof that anyone was there.</p>
-  <p>A mix made by a person carries that person's evening. The record that comes in a little early. The choice that should not work and does. I leave those in.</p>
-  <div class="tape">
-    <span class="mono">The mixtape for this chapter</span>
-    <strong>Decks, EFX &amp; 909</strong>
-    <span class="mono meta">Richie Hawtin · 1999 · 61 minutes</span>
-    <p>The mix CD as a construction: three decks, effects and a drum machine. On his own account.</p>
-    <div class="btns"><button type="button" class="load" data-src="https://w.soundcloud.com/player/?url=https%3A%2F%2Fsoundcloud.com%2Frichiehawtin%2Frichie-hawtin-decks-efx-909-01&color=%23b3240f&auto_play=true&show_comments=false" data-h="166" data-title="Decks, EFX &amp; 909">Play it here</button><a href="https://soundcloud.com/richiehawtin/richie-hawtin-decks-efx-909-01">Open on SoundCloud</a></div>
-    <div class="slot"></div>
-  </div>
+<section aria-labelledby="h-listen">
+<h2 id="h-listen">Listen</h2>
+<p>The newest episode is always at the top of the player. The next one comes out on Wednesday.</p>
+<div class="play"><button type="button" id="load" data-src="https://w.soundcloud.com/player/?url=https%3A//soundcloud.com/sebastiaan-hooft&amp;color=%23b3240f&amp;auto_play=false&amp;show_comments=false">Load the player</button><a href="https://soundcloud.com/sebastiaan-hooft">Open on SoundCloud</a><a href="https://www.1001tracklists.com/source/80bhhv/the-midnight-project/index.html">Every tracklist</a></div>
+<div id="slot"></div>
 </section>
 
-<style>
-.deck h4{font-family:var(--display);font-weight:900;font-size:1.9rem;text-transform:uppercase;margin:0;line-height:1}
-.meters{display:grid;grid-template-columns:repeat(4,1fr);gap:.5rem}
-.meter{border:1px solid var(--line);padding:.45rem .5rem;min-width:0}
-.meter b{display:block;font-family:var(--mono);font-size:1.3rem;font-weight:600;font-variant-numeric:tabular-nums;line-height:1.2}
-.promo{border:1px solid var(--ink);padding:.8rem;display:flex;flex-direction:column;gap:.6rem}
-.promo .id{font-family:var(--mono);font-weight:600;font-size:1.05rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
-.slots{display:grid;grid-template-columns:repeat(13,1fr);gap:3px}
-.slots span{aspect-ratio:1;border:1px solid var(--line);display:grid;place-items:center;font-family:var(--mono);font-size:.62rem;font-variant-numeric:tabular-nums;min-width:0}
-.slots span.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
-@media (max-width:480px){.meters{grid-template-columns:repeat(2,1fr)}.slots{grid-template-columns:repeat(7,1fr)}}
-</style>
-<section class="idea" id="abundance">
-  <div class="n mono"><span>Idea 6 of 7</span></div>
-  <h2><a href="#abundance">Scarcity made the selector. Abundance needs one.</a></h2>
-  <p>For decades the hard part was finding the music. Records were scarce, and a DJ's value lay in owning what others could not get. Identifying a track could take weeks of asking around. In 2002 a British service let you dial a short number, hold your phone to the speaker for thirty seconds, and get the title back by text. It was called Shazam.<sup><a href="#s24">24</a></sup></p>
-  <p>Now almost everything is available and identified, and much of that is the work of volunteers. One archive of DJ sets, MixesDB, grew to more than four and a half million track entries, all typed in by hand. A single contributor made over three hundred thousand edits. In June 2024 the site closed, and its data was rescued within days.<sup><a href="#s23">23</a></sup></p>
-  <p>The record shop counter has moved into the inbox. Labels send new music to DJs weeks before release, by invitation, through promo lists.<sup><a href="#s16">16</a></sup> The inbox is always full.</p>
-  <p>Streaming services offer to do the choosing for you. They look at what you played and serve more of it. That works when you know what you like. It works less well for music that is not out yet, or that you would never have searched for. Some analysts argue that heavy listeners are tiring of endless personal choice, and that radio made by people is becoming a place to discover music again.<sup><a href="#s18">18</a></sup> The platforms still handle the DJ mix awkwardly: Spotify's own rules do not allow DJ mixes to be published as podcasts.<sup><a href="#s19">19</a></sup></p>
-  <p>When music was scarce, the selector was the person who had it. Now that music is endless, the selector is the person who has listened.</p>
-  <div class="tape">
-    <span class="mono">The mixtape for this chapter</span>
-    <strong>Boiler Room Berlin</strong>
-    <span class="mono meta">Ben Klock · 2013 · about 90 minutes</span>
-    <p>The filmed set that anyone could watch from home. On Boiler Room's own channel.</p>
-    <div class="btns"><button type="button" class="load" data-src="https://www.youtube-nocookie.com/embed/DGWL7YI_2rI?autoplay=1" data-h="0" data-title="Boiler Room Berlin">Play it here</button><a href="https://www.youtube.com/watch?v=DGWL7YI_2rI">Open on YouTube</a></div>
-    <div class="slot"></div>
-  </div>
-</section>
-
-<style>
-.jcard{border:2px solid var(--ink);background:var(--bg);display:grid;grid-template-columns:2.2rem 1fr}
-.jcard .spine{background:var(--ink);color:var(--bg);font-family:var(--mono);font-size:.7rem;letter-spacing:.1em;text-transform:uppercase;writing-mode:vertical-rl;text-align:center;padding:.5rem 0}
-.jcard dl{margin:0;padding:.7rem .8rem;display:grid;gap:.35rem;font-family:var(--mono);font-size:.82rem;line-height:1.4}
-.jcard dt{color:var(--muted);font-size:.7rem;letter-spacing:.08em;text-transform:uppercase}
-.jcard dd{margin:0 0 .2rem;border-bottom:1px solid var(--line);min-height:1.5em;overflow-wrap:anywhere}
-.jcard .title dd{font-family:var(--display);font-weight:900;font-size:1.6rem;text-transform:uppercase;line-height:1.05}
-.player{margin:1.6rem 0 0;border:2px solid var(--ink);background:var(--panel);padding:1.1rem;display:flex;flex-direction:column;gap:.5rem}
-.player strong{font-family:var(--display);font-weight:900;font-size:1.7rem;text-transform:uppercase;line-height:1}
-.player p{margin:0;font-size:1rem;line-height:1.5}
-</style>
-<section class="idea" id="every-week">
-  <div class="n mono"><span>Idea 7 of 7</span></div>
-  <h2><a href="#every-week">Every week</a></h2>
-  <p>Adam Beyer's Drumcode Radio has passed 850 weekly episodes.<sup><a href="#s21">21</a></sup> The Resident Advisor podcast published a mix every Monday from March 2006 until it reached its thousandth in August 2025.<sup><a href="#s20">20</a></sup> The weekly show is what the mixtape became: the same act, on a schedule.</p>
-  <p>The Midnight Project is mine. It is one hour of techno every week. The first episode went out on 7 April 2022, and there have been more than 230 since.</p>
-  <p>The method is slow on purpose. More than two hundred promos arrive each week. I listen to them. About thirteen make the hour, and most are still unreleased on the day you hear them.</p>
-  <p>It is the same thing I did with a video recorder, and then with two turntables and a cassette deck. I was thirteen when I made my first mixtapes, and I have been behind the decks for more than thirty-five years since. None of those tapes survive. The habit does: listen to everything, so that you do not have to, and hand over the hour that was worth keeping.</p>
-  <p>The next one comes out on Wednesday.</p>
-  <div class="tape">
-    <span class="mono">The mixtape for this chapter</span>
-    <strong>The Midnight Project</strong>
-    <span class="mono meta">Sebastiaan Hooft · one hour, every week</span>
-    <p>My own show. The player carries the newest episodes.</p>
-    <div class="btns"><button type="button" class="load" data-src="https://w.soundcloud.com/player/?url=https%3A%2F%2Fsoundcloud.com%2Fsebastiaan-hooft&color=%23b3240f&auto_play=true&show_comments=false" data-h="360" data-title="The Midnight Project">Play it here</button><a href="https://soundcloud.com/sebastiaan-hooft">Open on SoundCloud</a></div>
-    <div class="slot"></div>
-  </div>
-</section>
-
-<style>
-.tape{margin:1.8rem 0 0;padding:1rem 0 0;border-top:2px solid var(--ink);display:flex;flex-direction:column;gap:.45rem}
-.tape strong{font-family:var(--display);font-weight:900;font-size:clamp(1.8rem,7vw,2.4rem);text-transform:uppercase;line-height:1}
-.tape p{margin:0;font-size:1.02rem;line-height:1.5}
-.tape .btns{align-items:center;gap:.9rem;margin-top:.3rem}
-.tape .load{background:var(--rec);border-color:var(--rec);color:#fff}
-.tape a{font-family:var(--mono);font-size:.84rem}
-.tape iframe{width:100%;border:0;display:block;margin-top:.5rem}
-.tape iframe.video{aspect-ratio:16/9;height:auto}
-.back{padding-top:3.2rem}
-.back h2{font-weight:900;font-size:2.2rem;text-transform:uppercase;border-top:2px solid var(--ink);padding-top:1rem;margin-bottom:1rem}
-.tl{list-style:none;margin:0;padding:0;display:grid;gap:.55rem;font-size:1.02rem;line-height:1.45}
-.tl li{display:grid;grid-template-columns:6.4rem 1fr;gap:.8rem}
-.tl b{font-family:var(--mono);font-size:.82rem;font-weight:600;padding-top:.18rem;font-variant-numeric:tabular-nums}
-.tl a{font-family:var(--mono);font-size:.8rem;white-space:nowrap}
-.qa h3{font-family:var(--body);font-weight:600;font-size:1.15rem;line-height:1.35;margin:1.1rem 0 .25rem}
-.qa p,.src li,.gear li,.gaps li{font-size:1.02rem;line-height:1.5}
-.src,.gear,.gaps ul{margin:0;padding-left:1.4rem;display:grid;gap:.35rem}
-.src li:target{background:var(--panel);outline:2px solid var(--rec);outline-offset:3px}
-.colo dt{font-family:var(--mono);font-size:.8rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin-top:1rem}
-.colo dd{margin:.2rem 0 0;font-size:1.02rem;line-height:1.5}
-.end{margin-top:3rem;border:2px solid var(--ink);padding:1.2rem;background:var(--panel)}
-.end strong{font-family:var(--display);font-weight:900;font-size:2rem;text-transform:uppercase;line-height:1;display:block;margin-bottom:.5rem}
-.end p{margin:0;font-size:1.05rem}
-</style>
-<section class="back" id="timeline">
-  <h2><a href="#timeline">Timeline</a></h2>
-  <ul class="tl">
-    <li><b>1963</b><span>Philips shows the compact cassette in Berlin and lets other makers use the format free of charge.</span></li>
-    <li><b>Early 1970s</b><span>Tom Moulton splices continuous dance tapes for a Fire Island club.</span></li>
-    <li><b>1977</b><span>The Electrifying Mojo starts on Detroit radio.</span></li>
-    <li><b>1979</b><span>Sony puts the Walkman on sale in Japan.</span></li>
-    <li><b>1981</b><span>The British record industry launches its campaign against home taping.</span></li>
-    <li><b>1984</b><span>Dano plays on Amsterdam pirate radio.</span></li>
-    <li><b>1980s</b><span>Jeff Mills mixes live on Detroit radio as The Wizard, and listeners tape the shows.</span></li>
-    <li><b>1989</b><span>DJ Rob starts his residency at Parkzicht in Rotterdam. Club tapes follow.</span></li>
-    <li><b>Early 1990s</b><span>UK promoters sell recordings of whole raves as tape packs.</span></li>
-    <li><b>1993</b><span>BBC Radio 1 starts the Essential Mix. <a href="https://podcasts.apple.com/podcast/id1343109030" aria-label="Listen to the Essential Mix">Listen</a></span></li>
-    <li><b>1995</b><span>The DJ-Kicks mix series begins. <a href="https://music.apple.com/jp/curator/dj-kicks/1558722612?l=en-US" aria-label="Listen to DJ-Kicks">Listen</a></span></li>
-    <li><b>1995</b><span>Jeff Mills records at the Liquid Room in Tokyo. <a href="https://www.axisrecords.com/?p=20516" aria-label="Find Live at the Liquid Room at Axis Records">Find it at Axis</a></span></li>
-    <li><b>1996</b><span>Betalounge in San Francisco starts streaming DJ sets online.</span></li>
-    <li><b>2005</b><span>Apple adds podcasts to iTunes.</span></li>
-    <li><b>2006</b><span>Resident Advisor starts its weekly podcast with RA.001 by Troy Pierce. <a href="https://1000.ra.co" aria-label="Listen in the Resident Advisor podcast archive">Listen in RA's archive</a></span></li>
-    <li><b>2010</b><span>Boiler Room begins with a webcam and a live stream.</span></li>
-    <li><b>2022</b><span>The first episode of The Midnight Project. <a href="https://player.captivate.fm/show/881e619d-20a4-44e0-a71a-0f29f9df0452" aria-label="Listen to The Midnight Project">Listen</a></span></li>
-    <li><b>2024</b><span>The volunteer archive MixesDB closes and is rescued within days.</span></li>
-    <li><b>2025</b><span>UK cassette sales rise 53 per cent in a year, to about 164,000.<sup><a href="#s22">22</a></sup></span></li>
-  </ul>
-</section>
-
-<section class="back qa" id="questions">
-  <h2><a href="#questions">Questions and answers</a></h2>
-  <h3>What is a mixtape?</h3>
-  <p>A mixtape is a set of tracks chosen and put in order by one person for someone else. A DJ mixtape adds live blending between the tracks, recorded as one continuous piece.</p>
-  <h3>What is a mixtape called today?</h3>
-  <p>Most people call it a DJ mix, a set or a radio show. The form is the same, but it now arrives as a stream or podcast episode.</p>
-  <h3>What is a selector?</h3>
-  <p>A selector is a DJ judged first by what they choose to play. The word comes from sound system culture and is now used across dance music.</p>
-  <h3>Who invented the cassette tape?</h3>
-  <p>A Philips team led by engineer Lou Ottens developed the compact cassette and showed it in Berlin in August 1963. Philips let other manufacturers use the format free of charge, which made it the world standard.</p>
-  <h3>Were there rave tapes in the Netherlands?</h3>
-  <p>Yes. The Rotterdam club Parkzicht sold tapes of its DJs roughly every two weeks from 1989, and hundreds survive. Much of the rest of Dutch tape culture was never documented.</p>
-  <h3>Do DJs pay to be on the radio?</h3>
-  <p>Some do. Certain stations charge a fee for a regular slot and say it covers their running costs, while others take shows without payment.</p>
-  <h3>What is The Midnight Project?</h3>
-  <p>It is a weekly one-hour techno show by Sebastiaan Hooft, running since 7 April 2022. Each episode is chosen from more than two hundred promos, and most of the music is unreleased when it airs.</p>
-</section>
-
-<section class="back gaps" id="gaps">
-  <h2><a href="#gaps">What nobody wrote down</a></h2>
-  <p>Researching this page turned up as many gaps as facts. These are the ones that matter most. If you know more, you are holding part of the record.</p>
-  <ul>
-    <li>Tape culture in Amsterdam's house and techno scene: who recorded, who sold, which shops. We found almost nothing in writing.</li>
-    <li>Which cassette decks and which tapes DJs actually recorded their mixes on. No source ties named models to DJ practice.</li>
-    <li>Whether clubs in Berlin and Belgium sold tapes of their DJs the way Parkzicht did.</li>
-    <li>Dutch radio shows that house and techno fans taped at home.</li>
-    <li>My own tapes. I have none left.</li>
-  </ul>
-</section>
-
-<section class="back" id="carriers">
-  <h2><a href="#carriers">Still on sale today</a></h2>
-  <ul class="gear">
-    <li><a href="https://maxell-usa.com/product/normal-bias-ur-90-minute-cassette-tapes-5-pack/">Maxell UR-90</a>, a blank ninety-minute cassette still in production.</li>
-    <li><a href="https://www.recordingthemasters.com/audiocassettes/">RTM C60 and C90</a>, new blank cassettes made in France.</li>
-    <li><a href="https://www.wearerewind.com/">We Are Rewind</a>, a new portable cassette player that also records.</li>
-    <li><a href="https://tascam.com/us/product/202mkvii/top">Tascam 202MKVII</a>, a double cassette deck.</li>
-    <li><a href="https://pro.sony/ue_US/products/headphones/mdr-7506">Sony MDR-7506</a>, the studio headphone from 1991.</li>
-    <li><a href="https://www.sennheiser.com/en-us/catalog/products/headphones/hd-25/hd-25-506909">Sennheiser HD 25</a>, the DJ headphone from 1988.</li>
-    <li><a href="https://www.technics.com/uk/products/dj-series/sl-1210mk7.html">Technics SL-1210MK7</a>, the current version of the DJ turntable.</li>
-  </ul>
-</section>
-
-<section class="back colo" id="colophon">
-  <h2><a href="#colophon">Colophon</a></h2>
-  <dl>
-    <dt>Words</dt><dd>Written for this page. Every dated claim carries a number that leads to its source below. Facts were checked in December 2026. Where a story rests on one account, the text says so.</dd>
-    <dt>Personal history</dt><dd>My own account. Nothing from my early years survives, so there are no photographs or tapes of that time.</dd>
-    <dt>Paid airtime</dt><dd>The passage on stations that charge for a slot is based on my own correspondence. No station is named and no amounts are quoted from it.</dd>
-    <dt>Music</dt><dd>No music is stored on this page. Each chapter ends with one mix, played from SoundCloud or YouTube. Three are on the account of the artist or the broadcaster: Richie Hawtin, Boiler Room and my own show. The Frankie Knuckles tape was published by Braxton Holmes, who kept it. The Wizard mixes, the Liquid Room recording and the Parkzicht tape are uploads by others, and we say so beside each one. If you hold the rights to one of them and want it taken off this page, tell me and it goes.</dd>
-    <dt>Images</dt><dd>This version uses no photographs. The objects are drawn for this page. Photographs will be added only from Wikimedia Commons under a free licence, each listed here with its author, licence and link.</dd>
-    <dt>Products and brands</dt><dd>Product names belong to their makers and are mentioned as history. Links go to the makers' own pages. Nobody paid to be listed and there are no affiliate links.</dd>
-    <dt>Type</dt><dd>Big Shoulders Display, Newsreader and JetBrains Mono, served by Google Fonts under the SIL Open Font License.</dd>
-    <dt>Privacy</dt><dd>This page stores nothing about you and sets no cookies. Nothing is loaded from SoundCloud or YouTube until you press a play button. After that, the player follows the rules of its own platform.</dd>
-    <dt>Made by</dt><dd>Sebastiaan Hooft, for the listeners of The Midnight Project. Research, writing and build were done with Claude, an AI model made by Anthropic.</dd>
-  </dl>
-</section>
-
-<section class="back" id="sources">
-  <h2><a href="#sources">Sources</a></h2>
-  <ol class="src">
-    <li id="s1"><a href="https://en.wikipedia.org/wiki/Lou_Ottens">Lou Ottens</a>, Wikipedia</li>
-    <li id="s2"><a href="https://www.theregister.com/Print/2013/08/30/50_years_of_the_compact_cassette/">Fifty years of the compact cassette</a>, The Register</li>
-    <li id="s3"><a href="https://daily.redbullmusicacademy.com/2016/06/electronic-music-mixtapes">The rise and fall of the electronic music mixtape in America</a>, Red Bull Music Academy</li>
-    <li id="s4"><a href="https://daily.redbullmusicacademy.com/2019/06/tape-packs-raves">Tape packs</a>, Red Bull Music Academy</li>
-    <li id="s5"><a href="https://artsandculture.google.com/story/a-brief-history-of-gabber-the-netherlands-institute-for-sound-and-vision/ugXxcmEzFVvjKQ?hl=en">A brief history of gabber</a>, Netherlands Institute for Sound and Vision</li>
-    <li id="s6"><a href="https://daily.redbullmusicacademy.com/2015/05/electrifying-mojo-feature">The Electrifying Mojo</a>, Red Bull Music Academy</li>
-    <li id="s7"><a href="https://daily.redbullmusicacademy.com/2014/11/detroit-radio-feature">Detroit radio</a>, Red Bull Music Academy</li>
-    <li id="s8"><a href="https://daily.redbullmusicacademy.com/2017/05/interview-jeff-mills/">Interview with Jeff Mills</a>, Red Bull Music Academy</li>
-    <li id="s9"><a href="https://www.rollingstone.com/music/music-news/pete-tong-essential-mix-dance-music-bbc-radio1-745904/">Pete Tong on the Essential Mix</a>, Rolling Stone</li>
-    <li id="s10"><a href="https://www.thefader.com/2025/12/11/jeff-mills-live-at-the-liquid-room-tokyo-30-anniversary-interview">Jeff Mills on Live at the Liquid Room</a>, The Fader</li>
-    <li id="s11"><a href="https://www.axisrecords.com/?p=20516">Live at the Liquid Room, cassette edition</a>, Axis Records</li>
-    <li id="s12"><a href="https://en.wikipedia.org/wiki/DE9_Closer_to_the_Edit">DE9: Closer to the Edit</a>, Wikipedia</li>
-    <li id="s13"><a href="https://www.electronicbeats.net/antwerp-part-2">Antwerp's record shops</a>, Electronic Beats</li>
-    <li id="s14"><a href="https://www.goethe.de/ins/ca/en/kul/kue/tkl/22901149.html">Monika Dietl and Berlin radio</a>, Goethe-Institut</li>
-    <li id="s15"><a href="https://artsandculture.google.com/story/VAVRtyQnqK-xFg">DT64</a>, exhibition text on Google Arts and Culture</li>
-    <li id="s16"><a href="https://www.mixcloud.com/blog/2024/10/23/how-djs-can-find-new-music-by-joining-promo-mailing-lists">Promo mailing lists</a>, Mixcloud</li>
-    <li id="s17"><a href="https://plus.inflyteapp.com/death-by-promo">Death by promo</a>, Inflyte</li>
-    <li id="s18"><a href="https://www.midiaresearch.com/blog/why-musics-next-discovery-engine-might-be-radio">Why music's next discovery engine might be radio</a>, MIDiA Research</li>
-    <li id="s19"><a href="https://support.spotify.com/creators/article/policy-on-submitting-music-via-spotify-for-creators">Policy on music in podcasts</a>, Spotify</li>
-    <li id="s20"><a href="https://ra.co/podcast/500">The RA Podcast</a>, Resident Advisor</li>
-    <li id="s21"><a href="https://podcasts.apple.com/gb/podcast/adam-beyer-presents-drumcode/id413995650">Drumcode Radio</a>, Apple Podcasts</li>
-    <li id="s22"><a href="https://officialcharts.com/chart-news/best-selling-cassettes-singles-albums-2025/">Cassette sales in 2025</a>, Official Charts</li>
-    <li id="s23"><a href="https://crackmagazine.net/article/long-reads/collective-archives-lose-mixesdb-closing/2">The closing of MixesDB</a>, Crack Magazine</li>
-    <li id="s24"><a href="https://en.wikipedia.org/wiki/Shazam_(music_app)">Shazam</a>, Wikipedia</li>
-    <li id="s25"><a href="https://en.wikipedia.org/wiki/Cassette_tape">Cassette tape</a>, Wikipedia</li>
-    <li id="s26"><a href="https://en.wikipedia.org/wiki/CD-R">CD-R</a>, Wikipedia</li>
-    <li id="s27"><a href="https://en.wikipedia.org/wiki/Essential_Mix">Essential Mix</a>, Wikipedia</li>
-    <li id="s28"><a href="https://dj.studio/blog/syndicast-x-djstudio">Radio show syndication</a>, DJ.Studio</li>
-    <li id="s29"><a href="https://www.wikipedia.org/wiki/Time-buy">Brokered programming</a>, Wikipedia</li>
-    <li id="s30"><a href="https://magneticmag.com/2024/06/internet-radio-for-djs/">Automatic mixing software</a>, Magnetic Magazine</li>
-  </ol>
-  <p class="mono" style="margin-top:1.6rem">Published 30 December 2026 · last updated December 2026</p>
-</section>
-
-
+<footer class="small">
+<h2>How I counted</h2>
+<p>The numbers come from my own weekly tracklists, episodes 1 to 235. An artist is counted once for every track they are credited on. Remixers are not counted. Guest mixes are included and the yearly best-of mix is not. Two episodes from 2022 have no saved tracklist, so that year is slightly undercounted.</p>
+<p>Nothing is loaded from SoundCloud until you press the button. The fonts come from Google Fonts.</p>
+<p>© 2026 Sebastiaan Hooft · <a href="https://www.sebastiaanhooft.com/the-midnight-project/">The Midnight Project</a></p>
+</footer>
 </main>
 <script>
-document.addEventListener('click',function(e){
-  var b=e.target.closest('button.load');if(!b)return;
-  var f=document.createElement('iframe');f.src=b.getAttribute('data-src');f.title=b.getAttribute('data-title');
-  f.allow='autoplay; encrypted-media; fullscreen';f.loading='lazy';
-  var hh=+b.getAttribute('data-h');if(hh){f.height=hh}else{f.className='video'}
-  var s=b.closest('.tape').querySelector('.slot');s.innerHTML='';s.appendChild(f);b.disabled=true;b.textContent='Player loaded below';
+document.getElementById('load').addEventListener('click',function(){
+  var f=document.createElement('iframe');f.src=this.getAttribute('data-src');f.title='The Midnight Project on SoundCloud';f.height=360;f.allow='autoplay';
+  document.getElementById('slot').appendChild(f);this.disabled=true;this.textContent='Player loaded below';
 });
 </script>
 </body>
