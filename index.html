@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Press Record</title>
-<meta name="claude:search" content="Press Record is a year-end gift from Sebastiaan Hooft to listeners of The Midnight Project: a first-person essay on the mixtape and the DJ as selector, from the cassette to the digital mix, with techno as the thread. Each of the seven parts ends with a small game about an object of its time: build a 1980s taping kit, fill one side of a C90, rewind a spilled tape with a pencil, wire up two turntables, burn a CD, clear 200 promos in 90 seconds. The games fill in the inlay card of your own tape. A reading page in concrete grey with condensed display type and a record-red accent, with numbered sources, a timeline, questions and answers and a colophon.">
+<meta name="claude:search" content="Press Record is a year-end gift from Sebastiaan Hooft to listeners of The Midnight Project: a first-person essay on the mixtape and the DJ as selector, from the cassette to the digital mix, with techno as the thread. Seven ideas with numbered sources, a timeline with listen links, questions and answers, a list of what was never documented, and a colophon. A reading page in concrete grey with condensed display type and a record-red accent.">
 <meta name="robots" content="noindex">
 <meta name="description" content="The story of the mixtape, from the first cassette to The Midnight Project, with techno as the thread. An essay on selectors by Sebastiaan Hooft, with seven small games.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -52,7 +52,7 @@ sup a{text-decoration:none;padding:0 .12em}
   <h1><span class="dot" aria-hidden="true"></span><span>Press</span><span>Record</span></h1>
   <p class="stand">The story of the mixtape, from the first cassette to The Midnight Project. Techno is the thread.</p>
   <div class="letter">
-    <p>Midnighters, this one is for you. Every week I hand you an hour of music. This time I wanted to give you the story behind it, with something to do at the end of each part.</p>
+    <p>Midnighters, this one is for you. Every week I hand you an hour of music. This time I wanted to give you the story behind it.</p>
     <p>Happy new year, Sebastiaan</p>
   </div>
   <div class="by mono"><span>By Sebastiaan Hooft</span><span>Published 30 December 2026</span><span>12 minute read</span></div>
@@ -110,29 +110,6 @@ button:disabled{opacity:.35;cursor:default}
   <p>A few years later the same city had The Wizard. That was Jeff Mills, though almost nobody knew it. By his own account the station chose the name. He was on call several times a day and later had a nightly show, working with three turntables and a tape machine. He stayed on the radio for about eight years.<sup><a href="#s8">8</a></sup> Listeners had no face to go with the sound. They had the choices he made, and that was enough to follow him.</p>
   <p>That is what a mixtape carries. The carrier changes about every ten years. In August 1963 Philips showed the compact cassette in Berlin. Its engineer, Lou Ottens, had settled the size with a block of wood that fitted his jacket pocket, and Philips let other companies use the format free of charge.<sup><a href="#s1">1</a></sup><sup><a href="#s2">2</a></sup> After the cassette came the mix CD, the stream and the podcast. Each was announced as the end of the one before.</p>
   <p>My own first tapes never had a name. I did not think they needed one. Whoever got one knew whose it was.</p>
-  <div class="stage" id="g-radio">
-    <div class="top"><span class="yr">1981</span><h3>Your turn<br>Tape it off the radio</h3></div>
-    <p>The record industry called it killing music. Everyone else called it Saturday. Tune in, hold the red key while the music plays, and let go before the DJ starts talking.</p>
-    <svg viewBox="0 0 360 190" role="img" aria-label="A radio cassette recorder with a red record key">
-      <path class="ink" d="M90 30V14h180v16"/>
-      <rect class="ink" x="20" y="30" width="320" height="130" rx="10"/>
-      <circle class="ink" cx="72" cy="95" r="34"/><circle class="thin" cx="72" cy="95" r="20"/>
-      <circle class="ink" cx="288" cy="95" r="34"/><circle class="thin" cx="288" cy="95" r="20"/>
-      <rect class="ink" x="124" y="56" width="112" height="56" rx="6"/>
-      <g class="spin"><circle class="ink" cx="154" cy="84" r="11"/><path class="ink" d="M154 73v7M144.500 89.500l6-3.500M163.500 89.500l-6-3.500"/></g>
-      <g class="spin"><circle class="ink" cx="206" cy="84" r="11"/><path class="ink" d="M206 73v7M196.500 89.500l6-3.500M215.500 89.500l-6-3.500"/></g>
-      <path class="thin" d="M124 44h112"/><circle class="lamp" cx="246" cy="44" r="4"/>
-      <rect class="thin" x="124" y="124" width="20" height="22" rx="2"/><rect class="thin" x="148" y="124" width="20" height="22" rx="2"/><rect class="thin" x="172" y="124" width="20" height="22" rx="2"/><rect class="red" x="196" y="124" width="40" height="22" rx="2"/>
-      <path class="thin" d="M20 178h320"/><rect id="r-music" class="ink" x="20" y="174" width="0" height="8" style="fill:var(--ink)"/><path id="r-talk" class="thin" d="M300 170v16" style="stroke-dasharray:3 3"/><rect id="r-head" class="red" x="19" y="168" width="3" height="20"/>
-    </svg>
-    <div class="row"><button id="r-tune" type="button">Tune in</button><button id="r-rec" class="hold" type="button" disabled>Hold to record</button></div>
-    <p class="out" id="r-out" aria-live="polite">The dashed line is where the DJ starts to talk.</p>
-    <p>Now put your kit together and write on the label, which is more than I ever did.</p>
-    <div class="kit" id="kit-home"></div>
-    <label class="mono" for="tape-name">Write on the label</label>
-    <input id="tape-name" type="text" maxlength="40" placeholder="Summer, side A" autocomplete="off">
-    <p class="out learn" id="learn-home" aria-live="polite">Three choices to make.</p>
-  </div>
 </section>
 
 <section class="idea" id="leaving-out">
@@ -142,19 +119,6 @@ button:disabled{opacity:.35;cursor:default}
   <p>The first people to make dance tapes worked the same way, with a razor blade. In the early 1970s Tom Moulton spliced tape by hand for a club on Fire Island. By his account, forty-five minutes of music took about eighty hours.<sup><a href="#s3">3</a></sup> Most of that time went into deciding what would not be on it.</p>
   <p>That is the part of the work nobody hears. A mix of thirteen records is also a list of several hundred records that were considered and put back. The head of one promo service has said that as a radio DJ he received around five hundred new tracks a week, more hours of music than a person is awake.<sup><a href="#s17">17</a></sup> Nobody can play that. Somebody can listen and say no, again and again, until an hour is left.</p>
   <p>A playlist that never ends has left nothing out. That is why it is hard to remember.</p>
-  <div class="stage" id="g-side">
-    <div class="top"><span class="yr">45:00</span><h3>Your turn<br>Fill side A</h3></div>
-    <p>These sixteen records are from my own collection, and together they run for more than a hundred minutes. One side of a C90 holds forty-five. Choose what goes on. Go over, and the last record is cut off.</p>
-    <svg viewBox="0 0 360 110" role="img" aria-label="The window of a cassette, with the tape winding from one reel to the other">
-      <rect class="ink" x="40" y="10" width="280" height="90" rx="45"/>
-      <circle class="thin" id="s-l" cx="110" cy="55" r="34"/><circle class="ink" cx="110" cy="55" r="10"/>
-      <circle class="thin" id="s-r" cx="250" cy="55" r="12"/><circle class="ink" cx="250" cy="55" r="10"/>
-      <rect class="red" id="s-end" x="178" y="20" width="4" height="70"/>
-    </svg>
-    <div class="btns" id="fill"></div>
-    <div class="bar"><i id="fill-bar"></i></div>
-    <p class="out" id="fill-out" aria-live="polite">0:00 of 45:00 used.</p>
-  </div>
 </section>
 
 <style>
@@ -205,29 +169,6 @@ button:disabled{opacity:.35;cursor:default}
   <p>A C90 cassette held forty-five minutes a side. There was a longer tape, the C120, but it was so thin that it stretched and broke, so ninety minutes became the practical ceiling.<sup><a href="#s25">25</a></sup> I learned to plan the last record of side A so it would not be cut off.</p>
   <p>A recordable CD held seventy-four minutes.<sup><a href="#s26">26</a></sup> In October 1995 Jeff Mills played at the Liquid Room in Tokyo, and the recording came out as a mix CD: thirty-eight tracks in sixty-seven minutes.<sup><a href="#s10">10</a></sup> No techno mix has been admired more, and part of the reason is the pressure of the clock. Nothing stays longer than it has to.</p>
   <p>A digital file has no limit at all. Yet the weekly shows that replaced the tape settled on one or two hours anyway. A fixed length forces an opening, a middle and an end. Take the limit away and the mix does not get better. It only gets longer.</p>
-  <div class="stage" id="g-pencil">
-    <div class="top"><span class="yr">1963</span><h3>Your turn<br>The compact cassette</h3></div>
-    <p>Thin tape came loose. Everyone who owned cassettes knew the fix. Put the pencil in the reel and turn it clockwise: drag in circles around the red pencil.</p>
-    <svg id="cass" viewBox="0 0 360 250" role="img" aria-label="A cassette with tape spilling out and a pencil in the left reel">
-      <rect class="ink" x="20" y="16" width="320" height="170" rx="12"/>
-      <rect class="thin" x="44" y="32" width="272" height="100" rx="6"/>
-      <path class="thin" d="M60 48h240M60 58h150"/>
-      <rect class="ink" x="96" y="70" width="168" height="48" rx="24"/>
-      <circle class="thin" id="pack-l" cx="130" cy="94" r="12"/>
-      <circle class="thin" id="pack-r" cx="230" cy="94" r="12"/>
-      <circle class="ink" cx="230" cy="94" r="9"/><path class="ink" d="M230 85v5M222.200 98.500l4.300-2.500M237.800 98.500l-4.300-2.500"/>
-      <path class="ink" d="M92 186l14-38h148l14 38"/>
-      <circle class="thin" cx="150" cy="170" r="4"/><circle class="thin" cx="210" cy="170" r="4"/>
-      <circle class="thin" cx="34" cy="30" r="3"/><circle class="thin" cx="326" cy="30" r="3"/><circle class="thin" cx="34" cy="172" r="3"/><circle class="thin" cx="326" cy="172" r="3"/>
-      <path class="ink" id="spill" d="M124 186c-34 58 44 18 66 40s74 4 52-40"/>
-      <g id="reel-l" class="hint">
-        <circle class="ink" cx="130" cy="94" r="9"/><path class="ink" d="M130 85v5M122.200 98.500l4.300-2.500M137.800 98.500l-4.300-2.500"/>
-        <rect class="red" x="126" y="18" width="8" height="70" rx="1"/><path class="red" d="M126 88h8l-4 9z"/>
-      </g>
-      <circle id="hit" cx="130" cy="94" r="80" fill="transparent" style="touch-action:none;cursor:grab"/>
-    </svg>
-    <div class="act"><p class="out" id="wind-out" aria-live="polite">The tape is out. Eight turns to go.</p><button id="wind-btn" type="button">Turn the pencil</button></div>
-  </div>
 </section>
 
 <style>
@@ -244,21 +185,6 @@ button:disabled{opacity:.35;cursor:default}
   <p>In each case the route was personal. You played a tape because of who gave it to you.</p>
   <p>The route today is called syndication. A DJ finishes one show and offers it to stations in many cities and countries, and there are services whose business is to make that match.<sup><a href="#s28">28</a></sup> There is a part of it that listeners rarely see. Some stations charge the DJ for the slot. At a small internet station it may be a few tens of pounds a month. The stations explain it plainly: an independent station pays for streaming, hosting, rent and people, and it receives more shows than it has hours. Radio has long had a name for programme makers buying their own airtime: brokered programming.<sup><a href="#s29">29</a></sup></p>
   <p>Other stations take a show because they want it, and no money moves. I offer mine free of charge and I never pay for placement. A show that airs because a station chose it carries the old kind of trust, the kind that came with a tape from a friend.</p>
-  <div class="stage" id="g-match">
-    <div class="top"><span class="yr">1979</span><h3>Your turn<br>Match the beats</h3></div>
-    <p>This was my set-up: two turntables and a mixer, with a cassette deck attached. The pitch fader arrived in 1979 and made mixing possible. The left record runs steady. Move the red fader until the right one runs with it, then hold it there.</p>
-    <svg viewBox="0 0 360 170" role="img" aria-label="Two turntables seen from above, each with a mark that turns with its beat">
-      <rect class="ink" x="10" y="10" width="150" height="150" rx="8"/><circle class="ink" cx="85" cy="85" r="60"/><circle class="thin" cx="85" cy="85" r="22"/>
-      <g id="m-a"><circle cx="85" cy="33" r="6" style="fill:var(--ink)"/></g>
-      <rect class="ink" x="200" y="10" width="150" height="150" rx="8"/><circle class="ink" cx="275" cy="85" r="60"/><circle class="thin" cx="275" cy="85" r="22"/>
-      <g id="m-b"><circle class="red" cx="275" cy="33" r="6"/></g>
-      <path class="thin" d="M160 60h40M160 110h40"/><circle class="lamp" cx="180" cy="85" r="7"/>
-    </svg>
-    <label class="mono" for="m-pitch">Pitch of the right record</label>
-    <input id="m-pitch" type="range" min="-4" max="4" step="0.02" value="0">
-    <div class="row"><button id="m-go" type="button">Start the records</button><span class="fig" id="m-fig">+0.00%</span></div>
-    <p class="out" id="m-out" aria-live="polite">With the sound off, watch the two marks: they should turn together.</p>
-  </div>
 </section>
 
 <section class="idea" id="mistakes">
@@ -268,17 +194,6 @@ button:disabled{opacity:.35;cursor:default}
   <p>A few years after Tokyo, Richie Hawtin went the other way. For a 2001 release he cut more than a hundred tracks into loops and rebuilt them on a computer.<sup><a href="#s12">12</a></sup> The mix stopped being a record of a night and became a composition.</p>
   <p>Both are legitimate. The difference matters more now, because software can assemble a mix by itself, matching tempo and key.<sup><a href="#s30">30</a></sup> A flawless blend is no longer proof that anyone was there.</p>
   <p>A mix made by a person carries that person's evening. The record that comes in a little early. The choice that should not work and does. I leave those in.</p>
-  <div class="stage" id="g-burn">
-    <div class="top"><span class="yr">1995</span><h3>Your turn<br>Burn a CD</h3></div>
-    <p>In 1995 the first CD burner under a thousand dollars went on sale. A blank disc holds 74 minutes and gives you one attempt: it cannot be erased. Hold the red button until the disc is full. Let go early and you have made a coaster.</p>
-    <svg viewBox="0 0 360 200" role="img" aria-label="A compact disc filling from the centre outward, and a stack of failed discs">
-      <circle class="ink" cx="150" cy="100" r="90"/><circle id="b-fill" cx="150" cy="100" r="16" style="fill:var(--ink);opacity:.14"/><circle class="ink" cx="150" cy="100" r="14"/>
-      <circle class="red" id="b-dot" cx="166" cy="100" r="5"/>
-      <g id="b-stack"></g><path class="thin" d="M280 180h60"/>
-    </svg>
-    <div class="row"><button id="b-hold" class="hold" type="button">Hold to burn</button><span class="fig" id="b-fig">0:00</span></div>
-    <p class="out" id="b-out" aria-live="polite">Blank disc in the tray. Blank discs used: 0.</p>
-  </div>
 </section>
 
 <style>
@@ -301,16 +216,6 @@ button:disabled{opacity:.35;cursor:default}
   <p>The record shop counter has moved into the inbox. Labels send new music to DJs weeks before release, by invitation, through promo lists.<sup><a href="#s16">16</a></sup> The inbox is always full.</p>
   <p>Streaming services offer to do the choosing for you. They look at what you played and serve more of it. That works when you know what you like. It works less well for music that is not out yet, or that you would never have searched for. Some analysts argue that heavy listeners are tiring of endless personal choice, and that radio made by people is becoming a place to discover music again.<sup><a href="#s18">18</a></sup> The platforms still handle the DJ mix awkwardly: Spotify's own rules do not allow DJ mixes to be published as podcasts.<sup><a href="#s19">19</a></sup></p>
   <p>When music was scarce, the selector was the person who had it. Now that music is endless, the selector is the person who has listened.</p>
-  <div class="stage" id="g-inbox">
-    <div class="top"><span class="yr">2026</span><h3>Your turn<br>The inbox</h3></div>
-    <p>This is my Monday, shortened: forty promos, thirty seconds. Every promo sounds different. You can only keep what you have heard, and the hour has thirteen places.</p>
-    <div class="row"><span class="mono">Time</span><span class="fig" id="i-time">0:30</span><span class="mono">Inbox</span><span class="fig" id="i-left">40</span><span class="mono">Heard</span><span class="fig" id="i-heard">0</span></div>
-    <svg class="wave" id="i-wave" viewBox="0 0 360 80" role="img" aria-label="The shape of the promo that is playing"></svg>
-    <div class="bar"><i id="i-bar"></i></div>
-    <div class="row"><button id="i-a" class="hold" type="button">Start the clock</button><button id="i-b" type="button" disabled>Skip unheard</button></div>
-    <div class="slots" id="i-slots" aria-label="Your thirteen places"></div>
-    <p class="out" id="i-out" aria-live="polite">Your hour is empty.</p>
-  </div>
 </section>
 
 <style>
@@ -332,25 +237,6 @@ button:disabled{opacity:.35;cursor:default}
   <p>The method is slow on purpose. More than two hundred promos arrive each week. I listen to them. About thirteen make the hour, and most are still unreleased on the day you hear them.</p>
   <p>It is the same thing I did with a video recorder, and then with two turntables and a cassette deck. I was thirteen when I made my first mixtapes, and I have been behind the decks for more than thirty-five years since. None of those tapes survive. The habit does: listen to everything, so that you do not have to, and hand over the hour that was worth keeping.</p>
   <p>The next one comes out on Wednesday.</p>
-  <div class="stage" id="g-card">
-    <div class="top"><span class="yr">Yours</span><h3>Your turn<br>The inlay card of your tape</h3></div>
-    <p>Everything you did on this page has been written onto the card. Empty lines mean there is still something to do above. Play it, copy it and pass it on, the way a tape went from hand to hand.</p>
-    <div class="jcard">
-      <div class="spine">Press Record · shooft.com</div>
-      <dl>
-        <div class="title"><dt>Title</dt><dd id="j-title"></dd></div>
-        <div><dt>Recorded with</dt><dd id="j-kit"></dd></div>
-        <div><dt>Radio take</dt><dd id="j-take"></dd></div>
-        <div><dt>Side A</dt><dd id="j-side"></dd></div>
-        <div><dt>Condition</dt><dd id="j-cond"></dd></div>
-        <div><dt>Beatmatch</dt><dd id="j-match"></dd></div>
-        <div><dt>CD copy</dt><dd id="j-cd"></dd></div>
-        <div><dt>Tracklist</dt><dd id="j-list"></dd></div>
-      </dl>
-    </div>
-    <div class="row"><button id="j-play" class="hold" type="button">Play my tape</button><button id="j-copy" type="button">Copy my card</button></div>
-    <p class="out" id="j-out" aria-live="polite"></p>
-  </div>
   <div class="player">
     <span class="mono">The Midnight Project · newest episode</span>
     <strong>Press play</strong>
@@ -450,9 +336,7 @@ button:disabled{opacity:.35;cursor:default}
     <dt>Words</dt><dd>Written for this page. Every dated claim carries a number that leads to its source below. Facts were checked in December 2026. Where a story rests on one account, the text says so.</dd>
     <dt>Personal history</dt><dd>My own account. Nothing from my early years survives, so there are no photographs or tapes of that time.</dd>
     <dt>Paid airtime</dt><dd>The passage on stations that charge for a slot is based on my own correspondence. No station is named and no amounts are quoted from it.</dd>
-    <dt>Sound</dt><dd>Every sound in the games is made by the page itself, in your browser: the beats, the hiss, the clicks. No recording is played.</dd>
     <dt>Music</dt><dd>No music is stored on this page. Every Listen link and player opens the official source: BBC Radio 1 for the Essential Mix, !K7 for DJ-Kicks, Axis Records for Live at the Liquid Room, Resident Advisor for its podcast, and the show's own player for The Midnight Project.</dd>
-    <dt>Records in the game</dt><dd>The sixteen records in the tape game are from my own collection. Titles, artists and lengths are those of the versions I own. Nothing is played.</dd>
     <dt>Images</dt><dd>This version uses no photographs. The objects are drawn for this page. Photographs will be added only from Wikimedia Commons under a free licence, each listed here with its author, licence and link.</dd>
     <dt>Products and brands</dt><dd>Product names belong to their makers and are mentioned as history. Links go to the makers' own pages. Nobody paid to be listed and there are no affiliate links.</dd>
     <dt>Type</dt><dd>Big Shoulders Display, Newsreader and JetBrains Mono, served by Google Fonts under the SIL Open Font License.</dd>
@@ -500,319 +384,5 @@ button:disabled{opacity:.35;cursor:default}
 
 
 </main>
-<button id="mute" type="button" aria-pressed="false">Sound is on</button>
-<script>
-(function(){
-  'use strict';
-  const $=id=>document.getElementById(id);
-  const mmss=x=>Math.floor(x/60)+':'+('0'+Math.floor(x%60)).slice(-2);
-  const pad=n=>('00'+n).slice(-3);
-  const card={title:'',kit:'',take:'',side:'',cond:'',match:'',cd:'',list:''};
-  function paint(){for(const k in card){const e=$('j-'+k);if(e)e.textContent=card[k]}}
-  function copy(text,btn,ok){
-    const done=y=>{btn.textContent=y?ok:'Copy failed, select the text'};
-    try{navigator.clipboard.writeText(text).then(()=>done(true),()=>done(false))}catch(e){done(false)}
-  }
-  function holdable(btn,down,up){
-    let on=false;
-    const d=e=>{if(btn.disabled||on)return;on=true;if(e.pointerId!==undefined){try{btn.setPointerCapture(e.pointerId)}catch(x){}}down()};
-    const u=()=>{if(!on)return;on=false;up()};
-    btn.addEventListener('pointerdown',d);btn.addEventListener('pointerup',u);btn.addEventListener('pointercancel',u);
-    btn.addEventListener('keydown',e=>{if((e.key===' '||e.key==='Enter')&&!e.repeat){e.preventDefault();d(e)}});
-    btn.addEventListener('keyup',e=>{if(e.key===' '||e.key==='Enter'){e.preventDefault();u()}});
-    btn.addEventListener('blur',u);btn.addEventListener('contextmenu',e=>e.preventDefault());
-    return ()=>{on=false};
-  }
-
-  /* sound: everything you hear is generated here */
-  let ac=null,master=null,muted=false,nbuf=null,hissNode=null;
-  function audio(){
-    if(ac){if(ac.state!=='running')ac.resume();return ac}
-    try{
-      try{if(navigator.audioSession)navigator.audioSession.type='playback'}catch(e){}
-      const C=window.AudioContext||window.webkitAudioContext;ac=new C();if(ac.state!=='running')ac.resume();
-      master=ac.createGain();master.gain.value=muted?0:.8;master.connect(ac.destination);
-      const n=ac.sampleRate;nbuf=ac.createBuffer(1,n,n);const d=nbuf.getChannelData(0);for(let i=0;i<n;i++)d[i]=Math.random()*2-1;
-    }catch(e){ac=null}
-    return ac;
-  }
-  const now=()=>ac?ac.currentTime:performance.now()/1000;
-  function env(g,t,d,peak){g.gain.setValueAtTime(.0001,t);g.gain.exponentialRampToValueAtTime(peak,t+.003);g.gain.exponentialRampToValueAtTime(.0001,t+.003+d)}
-  function tone(type,f0,f1,t,d,peak){
-    if(!ac)return;const o=ac.createOscillator(),g=ac.createGain();o.type=type;o.frequency.setValueAtTime(f0,t);
-    if(f1)o.frequency.exponentialRampToValueAtTime(f1,t+d*.5);env(g,t,d,peak);o.connect(g);g.connect(master);o.start(t);o.stop(t+d+.05);
-  }
-  function noise(t,d,peak,type,freq,q){
-    if(!ac)return;const s=ac.createBufferSource(),f=ac.createBiquadFilter(),g=ac.createGain();s.buffer=nbuf;
-    f.type=type;f.frequency.value=freq;f.Q.value=q||1;env(g,t,d,peak);s.connect(f);f.connect(g);g.connect(master);
-    s.start(t,Math.random()*.5);s.stop(t+d+.05);
-  }
-  const S={
-    kick:t=>{tone('sine',150,50,t,.2,.9);noise(t,.008,.2,'highpass',3000)},
-    hat:t=>noise(t,.04,.22,'highpass',7000),
-    clap:t=>{[0,.012,.024].forEach(x=>noise(t+x,.03,.3,'bandpass',1500,1.2));noise(t+.03,.12,.22,'bandpass',1500,1.2)},
-    shaker:t=>noise(t,.03,.1,'bandpass',5000,2),
-    bass:(t,f)=>tone('sawtooth',f,null,t,.14,.22),
-    click:t=>{noise(t,.004,.35,'highpass',2000);tone('sine',120,null,t,.06,.25)},
-    tick:t=>noise(t,.006,.25,'bandpass',2600,3),
-    thunk:t=>tone('sine',90,45,t,.18,.6),
-    chime:t=>{tone('triangle',880,null,t,.4,.28);tone('triangle',1320,null,t+.09,.4,.22)},
-    talk:t=>{for(let i=0;i<7;i++)noise(t+i*.12,.09,.28,'bandpass',500+Math.random()*900,5)},
-    buzz:t=>{tone('sine',50,null,t,.35,.35);tone('sine',100,null,t,.35,.2)}
-  };
-  function play(name,a){if(audio())S[name](ac.currentTime+.01,a)}
-  function hiss(on){
-    if(!audio())return;
-    if(on&&!hissNode){
-      const s=ac.createBufferSource(),f=ac.createBiquadFilter(),g=ac.createGain();s.buffer=nbuf;s.loop=true;f.type='highpass';f.frequency.value=2500;g.gain.value=.035;
-      s.connect(f);f.connect(g);g.connect(master);s.start();hissNode=s;
-    }else if(!on&&hissNode){try{hissNode.stop()}catch(e){}hissNode=null}
-  }
-  const mute=$('mute');
-  mute.addEventListener('click',()=>{muted=!muted;if(master)master.gain.value=muted?0:.8;mute.textContent=muted?'Sound is off':'Sound is on';mute.setAttribute('aria-pressed',muted?'true':'false')});
-
-  /* 1. tape it off the radio, then the kit */
-  (function(){
-    const box=$('g-radio'),tune=$('r-tune'),rec=$('r-rec'),out=$('r-out'),head=$('r-head'),music=$('r-music'),talk=$('r-talk');
-    let t0=0,T=0,playing=false,recording=false,recStart=0,raf=0,spoiled=false;
-    const X=t=>20+Math.min(1,t/(T+1.2))*320;
-    function frame(){
-      const t=now()-t0;head.setAttribute('x',X(t)-1);
-      if(recording){music.setAttribute('x',X(recStart));music.setAttribute('width',Math.max(0,X(t)-X(recStart)))}
-      if(recording&&t>=T&&!spoiled){spoiled=true;out.textContent='Too late. You taped the DJ. Tune in again.';play('buzz')}
-      if(t>=T+1.2){stop();if(!spoiled&&!card.take)out.textContent='The record is over. Tune in again.';return}
-      raf=requestAnimationFrame(frame);
-    }
-    function stop(){playing=false;recording=false;box.classList.remove('rolling');rec.disabled=true;tune.disabled=false;hiss(false);cancelAnimationFrame(raf)}
-    tune.addEventListener('click',()=>{
-      audio();T=5+Math.random()*3;t0=now()+.15;playing=true;spoiled=false;recording=false;music.setAttribute('width',0);
-      talk.setAttribute('d','M'+(20+T/(T+1.2)*320)+' 170v16');
-      if(ac){const step=.5;for(let b=0;b*step<T-.05;b++){S.kick(t0+b*step);S.hat(t0+b*step+.25);if(b%2)S.clap(t0+b*step)}S.talk(t0+T)}
-      tune.disabled=true;rec.disabled=false;out.textContent='Hold the red key. Let go just before the dashed line.';rec.focus();
-      raf=requestAnimationFrame(frame);
-    });
-    holdable(rec,()=>{
-      if(!playing||spoiled)return;recording=true;recStart=Math.max(0,now()-t0);box.classList.add('rolling');play('click');hiss(true);
-    },()=>{
-      if(!recording)return;recording=false;box.classList.remove('rolling');hiss(false);play('click');
-      if(spoiled)return;
-      const t=now()-t0,len=t-recStart,gap=T-t;
-      if(len<1.5){out.textContent='Too short to keep. Hold the key down longer.'}
-      else if(gap>1){out.textContent='Clean, but you stopped '+gap.toFixed(1)+' seconds early. Try to get closer.';card.take=len.toFixed(1)+' seconds, clean';paint()}
-      else{out.textContent='A clean take, '+gap.toFixed(1)+' seconds before the talking. Taping was timing.';card.take=len.toFixed(1)+' seconds, stopped '+gap.toFixed(1)+' s before the DJ';paint();play('chime')}
-    });
-
-    const ICON={
-      player:'<rect x="4" y="3" width="16" height="18" rx="2"/><circle cx="9" cy="10" r="2"/><circle cx="15" cy="10" r="2"/><path d="M8 17h8"/>',
-      phones:'<path d="M4 15v-3a8 8 0 0 1 16 0v3"/><rect x="2" y="14" width="5" height="7" rx="1"/><rect x="17" y="14" width="5" height="7" rx="1"/>',
-      tape:'<rect x="2" y="5" width="20" height="14" rx="2"/><circle cx="8" cy="12" r="2"/><circle cx="16" cy="12" r="2"/><path d="M8 14h8"/>'
-    };
-    const KIT=[
-      {k:'Player',i:'player',o:[
-        ['Sony Walkman TPS-L2','1979','The first Walkman. Music you taped at home could leave the house.'],
-        ['JVC RC-M90','boombox','One of the two status boomboxes of its day. Loud, heavy, carried on the shoulder.'],
-        ['Sharp GF-777','boombox','The other status boombox. By the mid-1980s many boomboxes had two decks, so you could copy a tape at home.']]},
-      {k:'Headphones',i:'phones',o:[
-        ['The foam pair from the box','','Thin pads on a steel band. Most people started here.'],
-        ['Sony MDR-V6','1985','Folding, tough and fairly neutral. Sony made it for thirty-five years.'],
-        ['Sennheiser HD 25','1988','Built for broadcast crews in loud places. DJs took it over. It is still made.']]},
-      {k:'Tape',i:'tape',o:[
-        ['TDK SA','high bias','On sale by the mid-1970s and the reference tape in Japan.'],
-        ['Maxell UR','normal bias','Made since the mid-1980s and still in production.'],
-        ['BASF chrome','chrome','BASF put the first chrome cassettes on sale in 1970.']]}
-    ];
-    const pick={},tn=$('tape-name'),learn=$('learn-home');
-    KIT.forEach((g,gi)=>{
-      const d=document.createElement('div');d.className='grp';
-      d.innerHTML='<div class="hd"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">'+ICON[g.i]+'</svg><span class="mono" id="kg'+gi+'">'+g.k+'</span></div>';
-      const row=document.createElement('div');row.className='btns';row.setAttribute('role','radiogroup');row.setAttribute('aria-labelledby','kg'+gi);
-      g.o.forEach((o,oi)=>{
-        const b=document.createElement('button');b.type='button';b.setAttribute('role','radio');b.setAttribute('aria-checked','false');
-        b.appendChild(document.createTextNode(o[0]));
-        if(o[1]){const s=document.createElement('small');s.textContent=o[1];b.appendChild(s)}
-        b.addEventListener('click',()=>{
-          pick[gi]=oi;[...row.children].forEach(x=>x.setAttribute('aria-checked','false'));b.setAttribute('aria-checked','true');play('click');
-          const left=KIT.length-Object.keys(pick).length;
-          learn.textContent=o[2]+(left?' '+left+' more to choose.':' Your kit is complete.');
-          card.kit=KIT.map((gg,i)=>pick[i]!==undefined?gg.o[pick[i]][0]:null).filter(Boolean).join(', ');paint();
-        });
-        row.appendChild(b);
-      });
-      d.appendChild(row);$('kit-home').appendChild(d);
-    });
-    tn.addEventListener('input',()=>{card.title=tn.value.trim();paint()});
-  })();
-
-  /* 2. fill side A */
-  (function(){
-    const REC=[["Jeff Mills","The Bells",288],["Laurent Garnier","Crispy Bacon",341],["The Aztec Mystic","Jaguar",396],["Dave Clarke","Wisdom to the Wise",371],["Dave Clarke","Southside",258],["Slam","Positive Education",515],["Speedy J","Pullover",237],["Speedy J","Pannik",456],["Joey Beltram","Drome",241],["Basic Channel","Phylyps Trak",599],["Vainqueur","Lyot (Maurizio Mix)",420],["Vitalic","La Rock 01",332],["Luke Slater","All Exhale (Trunk Mix)",412],["Technasia","Hydra",318],["Richie Hawtin","Minus Orange",402],["Octave One","Blackwater",444]],on={},FULL=2700,bar=$('fill-bar'),fo=$('fill-out');
-    bar.style.transition='width .2s';
-    function reels(p){p=Math.min(1,p);$('s-l').setAttribute('r',34-22*p);$('s-r').setAttribute('r',12+22*p)}
-    REC.forEach((r,i)=>{
-      const b=document.createElement('button');b.type='button';b.setAttribute('aria-pressed','false');
-      b.appendChild(document.createTextNode(r[1]));const sm=document.createElement('small');sm.textContent=r[0]+' · '+mmss(r[2]);b.appendChild(sm);
-      b.addEventListener('click',()=>{
-        on[i]=!on[i];b.setAttribute('aria-pressed',on[i]?'true':'false');
-        let tot=0;const names=[];REC.forEach((v,j)=>{if(on[j]){tot+=v[2];names.push(v[1])}});
-        const n=names.length,left=REC.length-n;
-        bar.style.width=Math.min(100,tot/FULL*100)+'%';reels(tot/FULL);
-        if(tot>FULL){card.side='';fo.textContent=mmss(tot)+' of 45:00. Too long by '+mmss(tot-FULL)+'. The last record is cut off. Something has to go.';play('buzz')}
-        else if(tot===FULL){card.side=names.join(', ')+' (45:00 exactly)';fo.textContent='45:00 exactly. Not a second of blank tape. '+left+' records stayed in the crate.';play('chime')}
-        else if(FULL-tot<=60&&n){card.side=names.join(', ')+' ('+mmss(tot)+')';fo.textContent=mmss(tot)+' of 45:00. That is a side. '+left+' records stayed in the crate. An exact fit exists.';play('click')}
-        else{card.side=n?names.join(', ')+' ('+mmss(tot)+')':'';fo.textContent=mmss(tot)+' of 45:00 used. '+mmss(FULL-tot)+' of blank tape left.';play('click')}
-        paint();
-      });
-      $('fill').appendChild(b);
-    });
-  })();
-
-  /* 3. pencil */
-  (function(){
-    const TURN=2*Math.PI,NEED=8*TURN,box=$('g-pencil'),hit=$('hit'),cass=$('cass'),reel=$('reel-l'),spill=$('spill'),wo=$('wind-out'),wb=$('wind-btn');
-    const LEN=spill.getTotalLength?spill.getTotalLength():260;let acc=0,last=null,ticks=0;
-    spill.style.strokeDasharray=LEN;
-    const packs=p=>{$('pack-l').setAttribute('r',12+p*9);$('pack-r').setAttribute('r',21-p*9)};packs(0);
-    function wind(d){
-      if(acc>=NEED||d<=0)return;reel.classList.remove('hint');acc=Math.min(NEED,acc+d);const p=acc/NEED;
-      spill.style.strokeDashoffset=LEN*p;reel.setAttribute('transform','rotate('+(acc*180/Math.PI)+' 130 94)');packs(p);
-      const k=Math.floor(acc/(TURN/6));if(k>ticks){ticks=k;play('tick')}
-      const left=Math.ceil((NEED-acc)/TURN);
-      if(acc>=NEED){wo.textContent='Tight again. Thin tape stretches, which is why a C120 broke and a C90 did not.';wb.textContent='Spill it again';card.cond='Repaired with a pencil';paint();box.classList.add('done');play('thunk')}
-      else wo.textContent=left+(left===1?' turn':' turns')+' to go.';
-    }
-    const ang=e=>{const r=cass.getBoundingClientRect();return Math.atan2(e.clientY-(r.top+r.height*94/250),e.clientX-(r.left+r.width*130/360))};
-    hit.addEventListener('pointerdown',e=>{audio();last=ang(e);try{hit.setPointerCapture(e.pointerId)}catch(x){}});
-    hit.addEventListener('pointermove',e=>{if(last===null)return;const a=ang(e);let d=a-last;if(d>Math.PI)d-=TURN;if(d<-Math.PI)d+=TURN;last=a;wind(d)});
-    ['pointerup','pointercancel'].forEach(n=>hit.addEventListener(n,()=>{last=null}));
-    wb.addEventListener('click',()=>{
-      if(acc>=NEED){acc=0;ticks=0;spill.style.strokeDashoffset=0;reel.removeAttribute('transform');packs(0);box.classList.remove('done');wo.textContent='The tape is out. Eight turns to go.';wb.textContent='Turn the pencil';return}
-      audio();wind(TURN);
-    });
-  })();
-
-  /* 4. match the beats */
-  (function(){
-    const box=$('g-match'),go=$('m-go'),pitch=$('m-pitch'),fig=$('m-fig'),out=$('m-out'),ma=$('m-a'),mb=$('m-b');
-    const BPM=128,PA=60/BPM;let run=false,off=0,nextA=0,nextB=0,beatA=0,beatB=0,timer=0,raf=0,good=0,lastT=0,locked=false;
-    const rate=()=>1+(off+parseFloat(pitch.value))/100;
-    function sched(){
-      const t=now();
-      while(nextA<t+.12){if(ac){S.kick(nextA);S.hat(nextA+PA/2)}nextA+=PA;beatA++}
-      while(nextB<t+.12){const pb=PA/rate();if(ac){if(beatB%2)S.clap(nextB);S.shaker(nextB);S.shaker(nextB+pb/2)}nextB+=pb;beatB++}
-    }
-    function frame(){
-      const t=now(),pb=PA/rate(),dt=t-lastT;lastT=t;
-      const phA=1-(nextA-t)/PA,phB=1-(nextB-t)/pb;
-      ma.setAttribute('transform','rotate('+((beatA+phA)%4*90)+' 85 85)');mb.setAttribute('transform','rotate('+((beatB+phB)%4*90)+' 275 85)');
-      const diff=(rate()-1)*100;
-      if(!locked){
-        if(Math.abs(diff)<.15){good+=dt;out.textContent='Close. Hold it there: '+Math.max(0,3.75-good).toFixed(1)+' seconds.'}
-        else{good=0;out.textContent=diff>0?'The right record is running ahead. Slow it down.':'The right record is falling behind. Speed it up.'}
-        if(good>=3.75){
-          locked=true;box.classList.add('locked');nextB=nextA;beatB=beatA;off=-parseFloat(pitch.value);
-          out.textContent='Locked for eight bars. The tape is rolling. That is a mix.';card.match='Held two records together for eight bars';paint();play('chime');hiss(true);setTimeout(()=>hiss(false),2500);
-        }
-      }
-      raf=requestAnimationFrame(frame);
-    }
-    function start(){
-      audio();run=true;locked=false;good=0;box.classList.remove('locked');
-      off=(Math.random()<.5?-1:1)*(1.5+Math.random()*1.5);pitch.value=0;fig.textContent='+0.00%';
-      const t=now()+.1;nextA=t;nextB=t+Math.random()*PA;beatA=0;beatB=0;lastT=now();
-      timer=setInterval(sched,25);raf=requestAnimationFrame(frame);go.textContent='Stop the records';
-    }
-    function stop(){run=false;clearInterval(timer);cancelAnimationFrame(raf);go.textContent='Start the records';if(!locked)out.textContent='Stopped. Start the records to try again.'}
-    go.addEventListener('click',()=>run?stop():start());
-    pitch.addEventListener('input',()=>{const v=parseFloat(pitch.value);fig.textContent=(v>=0?'+':'')+v.toFixed(2)+'%';if(locked){locked=false;good=0;box.classList.remove('locked')}});
-    document.addEventListener('visibilitychange',()=>{if(document.hidden&&run)stop()});
-  })();
-
-  /* 5. burn a CD */
-  (function(){
-    const hold=$('b-hold'),fill=$('b-fill'),dot=$('b-dot'),figb=$('b-fig'),out=$('b-out'),stack=$('b-stack');
-    const FULLT=6,CAP=4440;let p=0,on=false,raf=0,last=0,used=0,bad=0,osc=null,og=null,done=false;
-    function draw(){const r=16+72*p;fill.setAttribute('r',r);dot.setAttribute('cx',150+r);figb.textContent=mmss(CAP*p)}
-    function whirr(start){
-      if(!audio())return;
-      if(start){osc=ac.createOscillator();og=ac.createGain();const f=ac.createBiquadFilter();f.type='lowpass';f.frequency.value=900;osc.type='sawtooth';osc.frequency.value=70;og.gain.value=.05;osc.connect(f);f.connect(og);og.connect(master);osc.start()}
-      else if(osc){try{osc.stop()}catch(e){}osc=null}
-    }
-    function frame(){
-      const t=now();p=Math.min(1,p+(t-last)/FULLT);last=t;draw();if(osc)osc.frequency.value=70+150*p;
-      if(p>=1){finish(true);return}
-      raf=requestAnimationFrame(frame);
-    }
-    function finish(ok){
-      on=false;cancelAnimationFrame(raf);whirr(false);
-      if(ok){done=true;hold.disabled=true;out.textContent='Finalised: 74:00 on disc '+used+'. A tape could be recorded over. This could not. Blank discs used: '+used+'.';card.cd='Burned on disc '+used+(bad?', after '+bad+(bad===1?' coaster':' coasters'):'');paint();play('chime')}
-      else{
-        bad++;const y=176-bad*6;stack.innerHTML+='<path class="ink" d="M286 '+y+'h48"/>';
-        out.textContent='Coaster. It stopped at '+mmss(CAP*p)+' and a CD-R cannot be erased. New blank in the tray. Blank discs used: '+used+'.';p=0;draw();play('buzz');
-      }
-    }
-    holdable(hold,()=>{if(done)return;audio();if(p===0)used++;on=true;last=now();whirr(true);out.textContent='Burning. Do not let go.';raf=requestAnimationFrame(frame)},()=>{if(on)finish(false)});
-    draw();
-  })();
-
-  /* 6. the inbox */
-  const keptLoops=[];
-  function loopOf(i){
-    let s=(i*2654435761)>>>0;const rnd=()=>{s=(s*1664525+1013904223)>>>0;return s/4294967296};
-    const hd=.25+rnd()*.6,cl=rnd()<.6,bn=[41.2,49,55,61.7,65.4][Math.floor(rnd()*5)],p={k:[],h:[],c:[],b:[],f:bn};
-    for(let n=0;n<8;n++){p.k[n]=n%2===0||rnd()<.12;p.h[n]=rnd()<hd;p.c[n]=cl&&n%4===2;p.b[n]=rnd()<.45}
-    return p;
-  }
-  const STEP=60/130/2;
-  function playLoop(p,t){for(let n=0;n<8;n++){const x=t+n*STEP;if(p.k[n])S.kick(x);if(p.h[n])S.hat(x);if(p.c[n])S.clap(x);if(p.b[n])S.bass(x,p.f*2)}}
-  (function(){
-    const TOTAL=40,PLACES=13,CLOCK=30,LISTEN=8*STEP;
-    const a=$('i-a'),b=$('i-b'),wave=$('i-wave'),bar=$('i-bar'),out=$('i-out'),slots=$('i-slots');
-    let st={ph:'idle',i:1,heard:0,kept:[],end:0},tick=0,lt=0,cur=null;
-    function drawWave(p){
-      let h='';if(p)for(let n=0;n<8;n++){const v=(p.k[n]?40:0)+(p.c[n]?18:0)+(p.h[n]?10:0)+(p.b[n]?8:0)+4;h+='<rect x="'+(8+n*44)+'" y="'+(40-v/2)+'" width="32" height="'+v+'"/>'}
-      wave.innerHTML=h;
-    }
-    function draw(){
-      const left=st.ph==='idle'?CLOCK:Math.max(0,st.end-now());$('i-time').textContent=mmss(Math.ceil(left));
-      $('i-left').textContent=Math.max(0,TOTAL-st.i+1);$('i-heard').textContent=st.heard;
-      let h='';for(let k=0;k<PLACES;k++){const v=st.kept[k];h+='<span'+(v?' class="on"':'')+'>'+(v?pad(v):'')+'</span>'}slots.innerHTML=h;
-      const P=st.ph;a.textContent=P==='idle'?'Start the clock':P==='done'?'Try again':P==='ready'?'Listen to promo '+pad(st.i):P==='listening'?'Listening':(st.kept.length>=PLACES?'Keep, drop my oldest':'Keep');
-      a.disabled=P==='listening';b.textContent=P==='decide'?'Pass':'Skip unheard';b.disabled=!(P==='ready'||P==='decide');
-    }
-    function setBar(on){bar.style.transition='none';bar.style.width='0';if(on){void bar.offsetWidth;bar.style.transition='width '+LISTEN+'s linear';bar.style.width='100%'}}
-    function next(){st.i++;setBar(false);drawWave(null);if(st.i>TOTAL)finish();else{st.ph='ready';draw()}}
-    function finish(){
-      clearInterval(tick);clearTimeout(lt);st.ph='done';setBar(false);
-      out.textContent='Time. You heard '+st.heard+' of '+TOTAL+' and kept '+st.kept.length+'. '+(TOTAL-st.heard)+' promos went unheard. You can only choose what you have heard.';
-      keptLoops.length=0;st.kept.forEach(n=>keptLoops.push(loopOf(n)));
-      card.list=st.kept.length?st.kept.map(pad).join(' · ')+' (heard '+st.heard+' of '+TOTAL+')':'Nothing kept. Heard '+st.heard+' of '+TOTAL+'.';paint();draw();
-    }
-    function start(){
-      audio();st={ph:'ready',i:1,heard:0,kept:[],end:now()+CLOCK};out.textContent='The clock is running. Listen, or skip unheard.';
-      clearInterval(tick);tick=setInterval(()=>{if(now()>=st.end)finish();else draw()},100);draw();
-    }
-    a.addEventListener('click',()=>{
-      if(st.ph==='idle'||st.ph==='done')start();
-      else if(st.ph==='ready'){st.ph='listening';st.heard++;cur=loopOf(st.i);drawWave(cur);setBar(true);if(audio())playLoop(cur,ac.currentTime+.02);draw();lt=setTimeout(()=>{if(st.ph==='listening'){st.ph='decide';draw();a.focus()}},LISTEN*1000)}
-      else if(st.ph==='decide'){if(st.kept.length>=PLACES)st.kept.shift();st.kept.push(st.i);play('click');next()}
-    });
-    b.addEventListener('click',()=>{if(st.ph==='ready'||st.ph==='decide')next()});
-    draw();
-  })();
-
-  /* 7. the inlay card */
-  $('j-play').addEventListener('click',()=>{
-    const o=$('j-out');if(!keptLoops.length){o.textContent='There is nothing on the tape yet. Keep some promos in the inbox first.';return}
-    if(!audio()){o.textContent='This browser cannot make sound here. The card still tells the story.';return}
-    hiss(true);let t=ac.currentTime+.4;keptLoops.forEach(p=>{playLoop(p,t);playLoop(p,t+8*STEP);t+=16*STEP});
-    o.textContent='Playing your '+keptLoops.length+' kept promos in order.';setTimeout(()=>{hiss(false);o.textContent='That was your tape.'},(t-ac.currentTime+.3)*1000);
-  });
-  $('j-copy').addEventListener('click',()=>{
-    const L=['Title: '+(card.title||'unnamed'),'Recorded with: '+(card.kit||'-'),'Radio take: '+(card.take||'-'),'Side A: '+(card.side||'-'),'Condition: '+(card.cond||'-'),'Beatmatch: '+(card.match||'-'),'CD copy: '+(card.cd||'-'),'Tracklist: '+(card.list||'-')];
-    copy('My tape\n'+L.join('\n')+'\nPress Record, the story of the mixtape: shooft.com',$('j-copy'),'Copied');
-  });
-  paint();
-})();
-</script>
 </body>
 </html>
